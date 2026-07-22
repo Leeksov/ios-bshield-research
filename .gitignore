@@ -1,0 +1,25 @@
+# Target binary & IDA database (not for redistribution)
+context/
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.idb
+
+# macOS
+.DS_Store
+
+# Session / harness internals
+CLAUDE.md
+prompt.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Frida
+*.log
