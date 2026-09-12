@@ -1,0 +1,226 @@
+{
+  "sample_sha256": "206dbaf5382a5d6ad5c592c82e2eac263891310c18d51203a7e57c200450e8b6",
+  "ida": "9.4.0.260714",
+  "functions": [
+    {
+      "ea": "0x3a95b4",
+      "off": {
+        "lines": 102,
+        "while": 5,
+        "verified": true
+      },
+      "on": {
+        "lines": 61,
+        "while": 1,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 61,
+        "while": 1,
+        "verified": true
+      }
+    },
+    {
+      "ea": "0x28f444",
+      "off": {
+        "lines": 89,
+        "while": 5,
+        "verified": true
+      },
+      "on": {
+        "lines": 22,
+        "while": 0,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 22,
+        "while": 0,
+        "verified": true
+      }
+    },
+    {
+      "ea": "0x11970",
+      "off": {
+        "lines": 136,
+        "while": 5,
+        "verified": true
+      },
+      "on": {
+        "lines": 61,
+        "while": 1,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 61,
+        "while": 1,
+        "verified": true
+      }
+    },
+    {
+      "ea": "0x2a233c",
+      "off": {
+        "lines": 164,
+        "while": 5,
+        "verified": true
+      },
+      "on": {
+        "lines": 29,
+        "while": 0,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 29,
+        "while": 0,
+        "verified": true
+      }
+    },
+    {
+      "ea": "0x2a15a4",
+      "off": {
+        "lines": 342,
+        "while": 30,
+        "verified": true
+      },
+      "on": {
+        "lines": 99,
+        "while": 0,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 99,
+        "while": 0,
+        "verified": true
+      }
+    },
+    {
+      "ea": "0xc874",
+      "off": {
+        "lines": 53,
+        "while": 4,
+        "verified": true
+      },
+      "on": {
+        "lines": 13,
+        "while": 1,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 13,
+        "while": 1,
+        "verified": true
+      }
+    },
+    {
+      "ea": "0x4dcc",
+      "off": {
+        "lines": 4,
+        "while": 0,
+        "verified": true
+      },
+      "on": {
+        "lines": 4,
+        "while": 0,
+        "verified": true
+      },
+      "repeat": {
+        "lines": 4,
+        "while": 0,
+        "verified": true
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "ea": "0x3a95b4",
+      "stack": "complete",
+      "cases": 6,
+      "contexts": 39,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 27,
+      "errors": 0,
+      "svc_flags": 0
+    },
+    {
+      "ea": "0x2a233c",
+      "stack": "complete",
+      "cases": 28,
+      "contexts": 486,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 434,
+      "errors": 0,
+      "svc_flags": 0
+    },
+    {
+      "ea": "0x2a15a4",
+      "stack": "complete",
+      "cases": 42,
+      "contexts": 1020,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 945,
+      "errors": 0,
+      "svc_flags": 0
+    },
+    {
+      "ea": "0x28f444",
+      "stack": "complete",
+      "cases": 10,
+      "contexts": 84,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 65,
+      "errors": 0,
+      "svc_flags": 0
+    },
+    {
+      "ea": "0x11970",
+      "stack": "complete",
+      "cases": 16,
+      "contexts": 180,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 152,
+      "errors": 0,
+      "svc_flags": 0
+    },
+    {
+      "ea": "0xc874",
+      "stack": "complete",
+      "cases": 5,
+      "contexts": 31,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 20,
+      "errors": 0,
+      "svc_flags": 0
+    },
+    {
+      "ea": "0x4dcc",
+      "stack": "input_block_limit",
+      "cases": 0,
+      "contexts": 0,
+      "mba": 0,
+      "hash": 0,
+      "hash_candidates": 0,
+      "hash_reason": "no_recipe_call_comparison",
+      "edges": 0,
+      "errors": 0,
+      "svc_flags": 0
+    }
+  ],
+  "scope": "Seven BShield functions only; verify is structural, not an equivalence proof."
+}

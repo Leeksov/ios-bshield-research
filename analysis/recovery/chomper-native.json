@@ -1,0 +1,63 @@
+{
+  "sha256": "206dbaf5382a5d6ad5c592c82e2eac263891310c18d51203a7e57c200450e8b6",
+  "instructions": 379225,
+  "phase": "native_call",
+  "updates": [
+    {
+      "length": 0,
+      "bytes": null
+    },
+    {
+      "length": 8453,
+      "bytes": null
+    },
+    {
+      "length": 11,
+      "bytes": "0000000000000000000000"
+    },
+    {
+      "length": 16,
+      "bytes": "00000000000000000020000000000000"
+    }
+  ],
+  "tag_comparisons": [
+    {
+      "actual": "76a3b704e11cb1136794468df4eac8f3",
+      "expected": "4c08829c451a98a5e1f6e00d41fd274d",
+      "equal": false
+    }
+  ],
+  "last_va": "0x388208",
+  "retval": 0,
+  "status": "returned",
+  "index_offset": 0,
+  "stub_visits": {
+    "0x3d1fb8": 7,
+    "0x3d1fbc": 7,
+    "0x3d1fc0": 7,
+    "0x3d1db4": 18,
+    "0x3d1db8": 18,
+    "0x3d1dbc": 18,
+    "0x3d2318": 16,
+    "0x3d231c": 16,
+    "0x3d2320": 16,
+    "0x3d1928": 16,
+    "0x3d192c": 16,
+    "0x3d1930": 16,
+    "0x3d1b8c": 2,
+    "0x3d1b90": 2,
+    "0x3d1b94": 2,
+    "0x3d19ac": 16,
+    "0x3d19b0": 16,
+    "0x3d19b4": 16,
+    "0x3d19c4": 32,
+    "0x3d19c8": 32,
+    "0x3d19cc": 32,
+    "0x3d1b68": 2,
+    "0x3d1b6c": 2,
+    "0x3d1b70": 2,
+    "0x3d1fd0": 1,
+    "0x3d1fd4": 1,
+    "0x3d1fd8": 1
+  }
+}

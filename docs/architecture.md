@@ -1,5 +1,9 @@
 # Architecture
 
+> September 2026: see [the reassessment](obfuscation-reassessment.md) and
+> [corrected crypto analysis](crypto-analysis.md). Earlier detection claims
+> below are historical unless explicitly revalidated there.
+
 Functional map of the bshield SDK. All addresses are Mach-O virtual
 addresses (image base `0x0`).
 
@@ -11,7 +15,7 @@ addresses (image base `0x0`).
 | Type | iOS protection dylib (Obj-C) |
 | Functions | 13 880 total, 345 named |
 | Statically linked | OpenSSL (crypto), google protobuf (runtime only — no message classes) |
-| Image base | `0x0` (VA == file offset) |
+| Image base | `0x0` (use segment-specific VA/file translation) |
 
 ## Segments (protection-relevant)
 
@@ -74,7 +78,7 @@ every detection entrypoint. The 8 loadShield sites are just the boot-time
 detections; the other 40 are runtime detection invocations sharing the same
 gate.
 
-## Two CFF/VM interpreters
+## Two large native protection routines
 
 | Function | Size | BB | cx | Role |
 |----------|------|----|----|------|
@@ -91,13 +95,13 @@ Both:
 - are CFF-flattened: the `0x9BE5…`-style 64-bit constants are dispatcher
   *state values*, not opcodes.
 
-## Blob-decryptor VM — `sub_37B6E0` @ `0x37b6e0`
+## Authenticated blob decoder — `sub_37B6E0` @ `0x37b6e0`
 
-52 KB, 1865 BB, complexity 535. Parses and decrypts the 8469-byte config
-blob @ `0x3E0160` into the registry object. Not a state-machine CFF — uses
-bit-test dispatch on a fetched opcode byte `[ctx+0xA37]`. Contains the
-big-integer KDF and stream cipher documented in
-[crypto-analysis.md](crypto-analysis.md).
+Native table-based key preparation, custom-state ChaCha20/Poly1305 and environment
+checks. The alleged opcode byte at `+0xA37` is a boolean hook-detection result.
+A bytecode VM has not been established. The 8469-byte blob is now authenticated
+and decrypted offline into an 8453-byte container with 391 fields. Details and
+reproduction are in [crypto-analysis.md](crypto-analysis.md).
 
 ## ObjC classes
 
