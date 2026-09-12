@@ -1,0 +1,579 @@
+{
+  "range": [
+    "0x3dbfa0",
+    "0x40daf1"
+  ],
+  "rule": "split at raw 0x55; entire fragment XOR0x55; length>=4; ASCII32..126 only",
+  "occurrences": 142,
+  "unique": 88,
+  "strings": [
+    {
+      "va": "0x3dbfa0",
+      "text": "MobileSubstrate"
+    },
+    {
+      "va": "0x3dbfb0",
+      "text": "RocketBootstrap"
+    },
+    {
+      "va": "0x3dbfc0",
+      "text": "cynject"
+    },
+    {
+      "va": "0x3dc017",
+      "text": "UUUUUUUUU/Library/Caches"
+    },
+    {
+      "va": "0x3dff6c",
+      "text": "/System/Applications/Utilities/Console.app"
+    },
+    {
+      "va": "0x3dff97",
+      "text": "/usr/lib/frida/frida-agent.dylib"
+    },
+    {
+      "va": "0x3dffb8",
+      "text": "/usr/sbin/frida-server"
+    },
+    {
+      "va": "0x3dffcf",
+      "text": "/dev/fakevar"
+    },
+    {
+      "va": "0x3dffdc",
+      "text": "_dyld_image_count"
+    },
+    {
+      "va": "0x3dffee",
+      "text": "_dyld_get_image_name"
+    },
+    {
+      "va": "0x3e0003",
+      "text": "SubstrateLoader.dylib"
+    },
+    {
+      "va": "0x3e0019",
+      "text": "SSLKillSwitch"
+    },
+    {
+      "va": "0x3e0027",
+      "text": "TweakInject.dylib"
+    },
+    {
+      "va": "0x3e0039",
+      "text": "CydiaSubstrate"
+    },
+    {
+      "va": "0x3e0048",
+      "text": "PreferenceLoader"
+    },
+    {
+      "va": "0x3e0059",
+      "text": "WeeLoader"
+    },
+    {
+      "va": "0x3e0063",
+      "text": "libhooker"
+    },
+    {
+      "va": "0x3e006d",
+      "text": "SubstrateInserter"
+    },
+    {
+      "va": "0x3e007f",
+      "text": "SubstrateBootstrap"
+    },
+    {
+      "va": "0x3e0092",
+      "text": "Substitute"
+    },
+    {
+      "va": "0x3e009d",
+      "text": "FridaGadget"
+    },
+    {
+      "va": "0x3e00a9",
+      "text": "frida"
+    },
+    {
+      "va": "0x3e00af",
+      "text": "libcycript"
+    },
+    {
+      "va": "0x3e00ba",
+      "text": "/.file"
+    },
+    {
+      "va": "0x3e00c1",
+      "text": "dyld.bypass"
+    },
+    {
+      "va": "0x3e00cd",
+      "text": "/usr/lib/systemhook"
+    },
+    {
+      "va": "0x3e00e1",
+      "text": "/.jbroot"
+    },
+    {
+      "va": "0x3e00ea",
+      "text": "/usr/lib/roothideinit.dylib"
+    },
+    {
+      "va": "0x3e0106",
+      "text": "/usr/lib/roothidepatch.dylib"
+    },
+    {
+      "va": "0x3e0123",
+      "text": "openat"
+    },
+    {
+      "va": "0x3e012a",
+      "text": "abort"
+    },
+    {
+      "va": "0x3e0130",
+      "text": "exit"
+    },
+    {
+      "va": "0x3e0135",
+      "text": "_exit"
+    },
+    {
+      "va": "0x3e013b",
+      "text": "read"
+    },
+    {
+      "va": "0x3e0140",
+      "text": "fread"
+    },
+    {
+      "va": "0x3e0146",
+      "text": "fopen"
+    },
+    {
+      "va": "0x3e014c",
+      "text": "pthread_create"
+    },
+    {
+      "va": "0x40290e",
+      "text": "HJ~[VWV"
+    },
+    {
+      "va": "0x4035ed",
+      "text": "Qx~STRT~STRTT~STRTW~STRTTT~STRTTW"
+    },
+    {
+      "va": "0x403854",
+      "text": "QD~STPPR@~STPPRT[~STPPR@U~STPPR@T"
+    },
+    {
+      "va": "0x403d31",
+      "text": "H{~STPPR]V"
+    },
+    {
+      "va": "0x40aa53",
+      "text": "UUUUapplication/json"
+    },
+    {
+      "va": "0x40aae6",
+      "text": "json_data"
+    },
+    {
+      "va": "0x40aaf0",
+      "text": "type"
+    },
+    {
+      "va": "0x40aaf5",
+      "text": "string"
+    },
+    {
+      "va": "0x40aafc",
+      "text": "value"
+    },
+    {
+      "va": "0x40ab02",
+      "text": "UUUoverflow"
+    },
+    {
+      "va": "0x40ab0e",
+      "text": "basic"
+    },
+    {
+      "va": "0x40ab14",
+      "text": "exception"
+    },
+    {
+      "va": "0x40ab1e",
+      "text": "registers"
+    },
+    {
+      "va": "0x40ab28",
+      "text": "state"
+    },
+    {
+      "va": "0x40ab2e",
+      "text": "index"
+    },
+    {
+      "va": "0x40ab34",
+      "text": "current_thread"
+    },
+    {
+      "va": "0x40ab43",
+      "text": "stack"
+    },
+    {
+      "va": "0x40ab49",
+      "text": "notable_addresses"
+    },
+    {
+      "va": "0x40ab5b",
+      "text": "crash_info_message"
+    },
+    {
+      "va": "0x40ab6e",
+      "text": "reason"
+    },
+    {
+      "va": "0x40ab75",
+      "text": "mach"
+    },
+    {
+      "va": "0x40ab7a",
+      "text": "exception"
+    },
+    {
+      "va": "0x40ab84",
+      "text": "exception_name"
+    },
+    {
+      "va": "0x40ab93",
+      "text": "code"
+    },
+    {
+      "va": "0x40ab98",
+      "text": "code_name"
+    },
+    {
+      "va": "0x40aba2",
+      "text": "type"
+    },
+    {
+      "va": "0x40aba7",
+      "text": "mach"
+    },
+    {
+      "va": "0x40abac",
+      "text": "type"
+    },
+    {
+      "va": "0x40abb1",
+      "text": "cpp_exception"
+    },
+    {
+      "va": "0x40abbf",
+      "text": "cpp_exception"
+    },
+    {
+      "va": "0x40abcd",
+      "text": "name"
+    },
+    {
+      "va": "0x40abd2",
+      "text": "type"
+    },
+    {
+      "va": "0x40abd7",
+      "text": "nsexception"
+    },
+    {
+      "va": "0x40abe3",
+      "text": "nsexception"
+    },
+    {
+      "va": "0x40abef",
+      "text": "name"
+    },
+    {
+      "va": "0x40abf4",
+      "text": "referenced_object"
+    },
+    {
+      "va": "0x40ac06",
+      "text": "signal"
+    },
+    {
+      "va": "0x40ac0d",
+      "text": "signal"
+    },
+    {
+      "va": "0x40ac14",
+      "text": "name"
+    },
+    {
+      "va": "0x40ac19",
+      "text": "code"
+    },
+    {
+      "va": "0x40ac1e",
+      "text": "code_name"
+    },
+    {
+      "va": "0x40ac28",
+      "text": "type"
+    },
+    {
+      "va": "0x40ac2d",
+      "text": "signal"
+    },
+    {
+      "va": "0x40ac34",
+      "text": "build_code"
+    },
+    {
+      "va": "0x40ac3f",
+      "text": "version_name"
+    },
+    {
+      "va": "0x40ac4c",
+      "text": "created_at"
+    },
+    {
+      "va": "0x40ac57",
+      "text": "zlxkmq"
+    },
+    {
+      "va": "0x40ac5e",
+      "text": "zlxkmq"
+    },
+    {
+      "va": "0x40ac65",
+      "text": "type"
+    },
+    {
+      "va": "0x40ac6a",
+      "text": "zlxkmv"
+    },
+    {
+      "va": "0x40ac71",
+      "text": "zlxkmv"
+    },
+    {
+      "va": "0x40ac78",
+      "text": "report"
+    },
+    {
+      "va": "0x40ac7f",
+      "text": "crashed_thread"
+    },
+    {
+      "va": "0x40ac8e",
+      "text": "error"
+    },
+    {
+      "va": "0x40ac94",
+      "text": "report"
+    },
+    {
+      "va": "0x40ac9b",
+      "text": "report"
+    },
+    {
+      "va": "0x40aca2",
+      "text": "standard"
+    },
+    {
+      "va": "0x40acab",
+      "text": "user_atcrash"
+    },
+    {
+      "va": "0x40acb8",
+      "text": "device_info"
+    },
+    {
+      "va": "0x40acc4",
+      "text": "error"
+    },
+    {
+      "va": "0x40acca",
+      "text": "UUUUUUaddress"
+    },
+    {
+      "va": "0x40acd8",
+      "text": "crashed"
+    },
+    {
+      "va": "0x40ace0",
+      "text": "subcode"
+    },
+    {
+      "va": "0x40ace8",
+      "text": "Hooking"
+    },
+    {
+      "va": "0x40acf0",
+      "text": "message"
+    },
+    {
+      "va": "0x40acf8",
+      "text": "minimal"
+    },
+    {
+      "va": "0x40ad00",
+      "text": "threads"
+    },
+    {
+      "va": "0x40ad08",
+      "text": "Ubuild-info-url"
+    },
+    {
+      "va": "0x40ad18",
+      "text": "qxuzwl"
+    },
+    {
+      "va": "0x40ad21",
+      "text": "qxuzwl"
+    },
+    {
+      "va": "0x40ad28",
+      "text": "?code="
+    },
+    {
+      "va": "0x40b925",
+      "text": "POST"
+    },
+    {
+      "va": "0x40ccfc",
+      "text": "/System/Applications/Utilities/Console.app"
+    },
+    {
+      "va": "0x40cd27",
+      "text": "/usr/lib/frida/frida-agent.dylib"
+    },
+    {
+      "va": "0x40cd48",
+      "text": "/usr/sbin/frida-server"
+    },
+    {
+      "va": "0x40cd5f",
+      "text": "/dev/fakevar"
+    },
+    {
+      "va": "0x40cd6c",
+      "text": "_dyld_image_count"
+    },
+    {
+      "va": "0x40cd7e",
+      "text": "_dyld_get_image_name"
+    },
+    {
+      "va": "0x40cd93",
+      "text": "SubstrateLoader.dylib"
+    },
+    {
+      "va": "0x40cda9",
+      "text": "SSLKillSwitch"
+    },
+    {
+      "va": "0x40cdb7",
+      "text": "TweakInject.dylib"
+    },
+    {
+      "va": "0x40cdc9",
+      "text": "CydiaSubstrate"
+    },
+    {
+      "va": "0x40cdd8",
+      "text": "PreferenceLoader"
+    },
+    {
+      "va": "0x40cde9",
+      "text": "WeeLoader"
+    },
+    {
+      "va": "0x40cdf3",
+      "text": "libhooker"
+    },
+    {
+      "va": "0x40cdfd",
+      "text": "SubstrateInserter"
+    },
+    {
+      "va": "0x40ce0f",
+      "text": "SubstrateBootstrap"
+    },
+    {
+      "va": "0x40ce22",
+      "text": "Substitute"
+    },
+    {
+      "va": "0x40ce2d",
+      "text": "FridaGadget"
+    },
+    {
+      "va": "0x40ce39",
+      "text": "frida"
+    },
+    {
+      "va": "0x40ce3f",
+      "text": "libcycript"
+    },
+    {
+      "va": "0x40ce4a",
+      "text": "/.file"
+    },
+    {
+      "va": "0x40ce51",
+      "text": "dyld.bypass"
+    },
+    {
+      "va": "0x40ce5d",
+      "text": "/usr/lib/systemhook"
+    },
+    {
+      "va": "0x40ce71",
+      "text": "/.jbroot"
+    },
+    {
+      "va": "0x40ce7a",
+      "text": "/usr/lib/roothideinit.dylib"
+    },
+    {
+      "va": "0x40ce96",
+      "text": "/usr/lib/roothidepatch.dylib"
+    },
+    {
+      "va": "0x40ceb3",
+      "text": "openat"
+    },
+    {
+      "va": "0x40ceba",
+      "text": "abort"
+    },
+    {
+      "va": "0x40cec0",
+      "text": "exit"
+    },
+    {
+      "va": "0x40cec5",
+      "text": "_exit"
+    },
+    {
+      "va": "0x40cecb",
+      "text": "read"
+    },
+    {
+      "va": "0x40ced0",
+      "text": "fread"
+    },
+    {
+      "va": "0x40ced6",
+      "text": "fopen"
+    },
+    {
+      "va": "0x40cedc",
+      "text": "pthread_create"
+    }
+  ]
+}

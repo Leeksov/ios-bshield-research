@@ -1,0 +1,2745 @@
+{
+  "cipher": "custom-state ChaCha4",
+  "double_rounds": 2,
+  "counter": "absolute_offset // 64 + 1",
+  "count": 391,
+  "fields": [
+    {
+      "id": 0,
+      "offset": 1636,
+      "size": 1,
+      "decoded_hex": "69",
+      "text_utf8": "i"
+    },
+    {
+      "id": 1,
+      "offset": 1637,
+      "size": 1,
+      "decoded_hex": "6e",
+      "text_utf8": "n"
+    },
+    {
+      "id": 2,
+      "offset": 1638,
+      "size": 1,
+      "decoded_hex": "73",
+      "text_utf8": "s"
+    },
+    {
+      "id": 3,
+      "offset": 1639,
+      "size": 1,
+      "decoded_hex": "65",
+      "text_utf8": "e"
+    },
+    {
+      "id": 4,
+      "offset": 1640,
+      "size": 2,
+      "decoded_hex": "3332",
+      "text_utf8": "32"
+    },
+    {
+      "id": 5,
+      "offset": 1642,
+      "size": 2,
+      "decoded_hex": "3332",
+      "text_utf8": "32"
+    },
+    {
+      "id": 6,
+      "offset": 1644,
+      "size": 2,
+      "decoded_hex": "3332",
+      "text_utf8": "32"
+    },
+    {
+      "id": 7,
+      "offset": 1646,
+      "size": 2,
+      "decoded_hex": "3332",
+      "text_utf8": "32"
+    },
+    {
+      "id": 8,
+      "offset": 1648,
+      "size": 8,
+      "decoded_hex": "66636d2d6c6f672d",
+      "text_utf8": "fcm-log-"
+    },
+    {
+      "id": 9,
+      "offset": 1656,
+      "size": 1,
+      "decoded_hex": "2e",
+      "text_utf8": "."
+    },
+    {
+      "id": 10,
+      "offset": 1657,
+      "size": 39,
+      "decoded_hex": "68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f66636d2d6c6f672f",
+      "text_utf8": "https://storage.googleapis.com/fcm-log/"
+    },
+    {
+      "id": 11,
+      "offset": 1696,
+      "size": 1,
+      "decoded_hex": "2e",
+      "text_utf8": "."
+    },
+    {
+      "id": 12,
+      "offset": 1697,
+      "size": 24,
+      "decoded_hex": "6170706c69636174696f6e2f6f637465742d73747265616d",
+      "text_utf8": "application/octet-stream"
+    },
+    {
+      "id": 13,
+      "offset": 1721,
+      "size": 2,
+      "decoded_hex": "2c20",
+      "text_utf8": ", "
+    },
+    {
+      "id": 14,
+      "offset": 1723,
+      "size": 7,
+      "decoded_hex": "6e735f6b657973",
+      "text_utf8": "ns_keys"
+    },
+    {
+      "id": 15,
+      "offset": 1730,
+      "size": 11,
+      "decoded_hex": "4355525f555345525f4944",
+      "text_utf8": "CUR_USER_ID"
+    },
+    {
+      "id": 16,
+      "offset": 1741,
+      "size": 7,
+      "decoded_hex": "757365725f6964",
+      "text_utf8": "user_id"
+    },
+    {
+      "id": 17,
+      "offset": 1748,
+      "size": 25,
+      "decoded_hex": "62736869656c642e436f6e6669672e7365727665725f75726c",
+      "text_utf8": "bshield.Config.server_url"
+    },
+    {
+      "id": 18,
+      "offset": 1773,
+      "size": 32,
+      "decoded_hex": "62736869656c642e436f6e6669672e72656d6f74655f636f6e6669675f75726c",
+      "text_utf8": "bshield.Config.remote_config_url"
+    },
+    {
+      "id": 19,
+      "offset": 1805,
+      "size": 24,
+      "decoded_hex": "62736869656c642e436f6e6669672e62756e646c655f6964",
+      "text_utf8": "bshield.Config.bundle_id"
+    },
+    {
+      "id": 20,
+      "offset": 1829,
+      "size": 29,
+      "decoded_hex": "62736869656c642e436f6e6669672e6672616d65776f726b5f6c697374",
+      "text_utf8": "bshield.Config.framework_list"
+    },
+    {
+      "id": 21,
+      "offset": 1858,
+      "size": 29,
+      "decoded_hex": "62736869656c642e436f6e6669672e62696e64696e675f646f6d61696e",
+      "text_utf8": "bshield.Config.binding_domain"
+    },
+    {
+      "id": 22,
+      "offset": 1887,
+      "size": 23,
+      "decoded_hex": "62736869656c642e436f6e6669672e6275696c645f6964",
+      "text_utf8": "bshield.Config.build_id"
+    },
+    {
+      "id": 23,
+      "offset": 1910,
+      "size": 29,
+      "decoded_hex": "62736869656c642e436f6e6669672e6170695f726571756573745f6964",
+      "text_utf8": "bshield.Config.api_request_id"
+    },
+    {
+      "id": 24,
+      "offset": 1939,
+      "size": 14,
+      "decoded_hex": "62736869656c642e436f6e666967",
+      "text_utf8": "bshield.Config"
+    },
+    {
+      "id": 25,
+      "offset": 1953,
+      "size": 29,
+      "decoded_hex": "62736869656c642e4e6574776f726b42696e64696e672e737566666978",
+      "text_utf8": "bshield.NetworkBinding.suffix"
+    },
+    {
+      "id": 26,
+      "offset": 1982,
+      "size": 32,
+      "decoded_hex": "62736869656c642e4e6574776f726b42696e64696e672e6465766963655f6964",
+      "text_utf8": "bshield.NetworkBinding.device_id"
+    },
+    {
+      "id": 27,
+      "offset": 2014,
+      "size": 37,
+      "decoded_hex": "62736869656c642e4e6574776f726b42696e64696e672e736869656c645f76657273696f6e",
+      "text_utf8": "bshield.NetworkBinding.shield_version"
+    },
+    {
+      "id": 28,
+      "offset": 2051,
+      "size": 22,
+      "decoded_hex": "62736869656c642e4e6574776f726b42696e64696e67",
+      "text_utf8": "bshield.NetworkBinding"
+    },
+    {
+      "id": 29,
+      "offset": 2073,
+      "size": 21,
+      "decoded_hex": "62736869656c642e456e6372797074656444617461",
+      "text_utf8": "bshield.EncryptedData"
+    },
+    {
+      "id": 30,
+      "offset": 2094,
+      "size": 26,
+      "decoded_hex": "62736869656c642e44657669636549642e76656e646f725f6964",
+      "text_utf8": "bshield.DeviceId.vendor_id"
+    },
+    {
+      "id": 31,
+      "offset": 2120,
+      "size": 16,
+      "decoded_hex": "62736869656c642e4465766963654964",
+      "text_utf8": "bshield.DeviceId"
+    },
+    {
+      "id": 32,
+      "offset": 2136,
+      "size": 15,
+      "decoded_hex": "62736869656c642e42617474657279",
+      "text_utf8": "bshield.Battery"
+    },
+    {
+      "id": 33,
+      "offset": 2151,
+      "size": 16,
+      "decoded_hex": "62736869656c642e4370752e6e616d65",
+      "text_utf8": "bshield.Cpu.name"
+    },
+    {
+      "id": 34,
+      "offset": 2167,
+      "size": 11,
+      "decoded_hex": "62736869656c642e437075",
+      "text_utf8": "bshield.Cpu"
+    },
+    {
+      "id": 35,
+      "offset": 2178,
+      "size": 14,
+      "decoded_hex": "62736869656c642e53637265656e",
+      "text_utf8": "bshield.Screen"
+    },
+    {
+      "id": 36,
+      "offset": 2192,
+      "size": 20,
+      "decoded_hex": "62736869656c642e536f756e642e6f7574707574",
+      "text_utf8": "bshield.Sound.output"
+    },
+    {
+      "id": 37,
+      "offset": 2212,
+      "size": 19,
+      "decoded_hex": "62736869656c642e536f756e642e696e707574",
+      "text_utf8": "bshield.Sound.input"
+    },
+    {
+      "id": 38,
+      "offset": 2231,
+      "size": 13,
+      "decoded_hex": "62736869656c642e536f756e64",
+      "text_utf8": "bshield.Sound"
+    },
+    {
+      "id": 39,
+      "offset": 2244,
+      "size": 18,
+      "decoded_hex": "62736869656c642e53797374656d496e666f",
+      "text_utf8": "bshield.SystemInfo"
+    },
+    {
+      "id": 40,
+      "offset": 2262,
+      "size": 15,
+      "decoded_hex": "62736869656c642e53746f72616765",
+      "text_utf8": "bshield.Storage"
+    },
+    {
+      "id": 41,
+      "offset": 2277,
+      "size": 27,
+      "decoded_hex": "62736869656c642e4f534275696c642e6465766963655f6e616d65",
+      "text_utf8": "bshield.OSBuild.device_name"
+    },
+    {
+      "id": 42,
+      "offset": 2304,
+      "size": 26,
+      "decoded_hex": "62736869656c642e4f534275696c642e6f735f76657273696f6e",
+      "text_utf8": "bshield.OSBuild.os_version"
+    },
+    {
+      "id": 43,
+      "offset": 2330,
+      "size": 29,
+      "decoded_hex": "62736869656c642e4f534275696c642e6b65726e5f686f73746e616d65",
+      "text_utf8": "bshield.OSBuild.kern_hostname"
+    },
+    {
+      "id": 44,
+      "offset": 2359,
+      "size": 27,
+      "decoded_hex": "62736869656c642e4f534275696c642e6b65726e5f6f7374797065",
+      "text_utf8": "bshield.OSBuild.kern_ostype"
+    },
+    {
+      "id": 45,
+      "offset": 2386,
+      "size": 30,
+      "decoded_hex": "62736869656c642e4f534275696c642e6b65726e5f6f7372656c65617365",
+      "text_utf8": "bshield.OSBuild.kern_osrelease"
+    },
+    {
+      "id": 46,
+      "offset": 2416,
+      "size": 28,
+      "decoded_hex": "62736869656c642e4f534275696c642e6b65726e5f76657273696f6e",
+      "text_utf8": "bshield.OSBuild.kern_version"
+    },
+    {
+      "id": 47,
+      "offset": 2444,
+      "size": 30,
+      "decoded_hex": "62736869656c642e4f534275696c642e6b65726e5f6f7376657273696f6e",
+      "text_utf8": "bshield.OSBuild.kern_osversion"
+    },
+    {
+      "id": 48,
+      "offset": 2474,
+      "size": 26,
+      "decoded_hex": "62736869656c642e4f534275696c642e68775f6d616368696e65",
+      "text_utf8": "bshield.OSBuild.hw_machine"
+    },
+    {
+      "id": 49,
+      "offset": 2500,
+      "size": 26,
+      "decoded_hex": "62736869656c642e4f534275696c642e68775f70726f64756374",
+      "text_utf8": "bshield.OSBuild.hw_product"
+    },
+    {
+      "id": 50,
+      "offset": 2526,
+      "size": 24,
+      "decoded_hex": "62736869656c642e4f534275696c642e68775f6d6f64656c",
+      "text_utf8": "bshield.OSBuild.hw_model"
+    },
+    {
+      "id": 51,
+      "offset": 2550,
+      "size": 25,
+      "decoded_hex": "62736869656c642e4f534275696c642e68775f746172676574",
+      "text_utf8": "bshield.OSBuild.hw_target"
+    },
+    {
+      "id": 52,
+      "offset": 2575,
+      "size": 15,
+      "decoded_hex": "62736869656c642e4f534275696c64",
+      "text_utf8": "bshield.OSBuild"
+    },
+    {
+      "id": 53,
+      "offset": 2590,
+      "size": 33,
+      "decoded_hex": "62736869656c642e4e6574776f726b496e746572666163652e6966615f6e616d65",
+      "text_utf8": "bshield.NetworkInterface.ifa_name"
+    },
+    {
+      "id": 54,
+      "offset": 2623,
+      "size": 27,
+      "decoded_hex": "62736869656c642e4e6574776f726b496e746572666163652e6970",
+      "text_utf8": "bshield.NetworkInterface.ip"
+    },
+    {
+      "id": 55,
+      "offset": 2650,
+      "size": 24,
+      "decoded_hex": "62736869656c642e4e6574776f726b496e74657266616365",
+      "text_utf8": "bshield.NetworkInterface"
+    },
+    {
+      "id": 56,
+      "offset": 2674,
+      "size": 15,
+      "decoded_hex": "62736869656c642e4e6574776f726b",
+      "text_utf8": "bshield.Network"
+    },
+    {
+      "id": 57,
+      "offset": 2689,
+      "size": 32,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e74696d657a6f6e65",
+      "text_utf8": "bshield.Personalization.timezone"
+    },
+    {
+      "id": 58,
+      "offset": 2721,
+      "size": 32,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e6c616e6775616765",
+      "text_utf8": "bshield.Personalization.language"
+    },
+    {
+      "id": 59,
+      "offset": 2753,
+      "size": 31,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e636f756e747279",
+      "text_utf8": "bshield.Personalization.country"
+    },
+    {
+      "id": 60,
+      "offset": 2784,
+      "size": 32,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e63757272656e6379",
+      "text_utf8": "bshield.Personalization.currency"
+    },
+    {
+      "id": 61,
+      "offset": 2816,
+      "size": 32,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e63616c656e646172",
+      "text_utf8": "bshield.Personalization.calendar"
+    },
+    {
+      "id": 62,
+      "offset": 2848,
+      "size": 33,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e6b6579626f61726473",
+      "text_utf8": "bshield.Personalization.keyboards"
+    },
+    {
+      "id": 63,
+      "offset": 2881,
+      "size": 29,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e2e666f6e7473",
+      "text_utf8": "bshield.Personalization.fonts"
+    },
+    {
+      "id": 64,
+      "offset": 2910,
+      "size": 23,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e",
+      "text_utf8": "bshield.Personalization"
+    },
+    {
+      "id": 65,
+      "offset": 2933,
+      "size": 25,
+      "decoded_hex": "62736869656c642e446576696365496e666f726d6174696f6e",
+      "text_utf8": "bshield.DeviceInformation"
+    },
+    {
+      "id": 66,
+      "offset": 2958,
+      "size": 15,
+      "decoded_hex": "62736869656c642e506f696e746572",
+      "text_utf8": "bshield.Pointer"
+    },
+    {
+      "id": 67,
+      "offset": 2973,
+      "size": 32,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e6465766963655f6964",
+      "text_utf8": "bshield.InternalReport.device_id"
+    },
+    {
+      "id": 68,
+      "offset": 3005,
+      "size": 34,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e6465766963655f6e616d65",
+      "text_utf8": "bshield.InternalReport.device_name"
+    },
+    {
+      "id": 69,
+      "offset": 3039,
+      "size": 33,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e6f735f76657273696f6e",
+      "text_utf8": "bshield.InternalReport.os_version"
+    },
+    {
+      "id": 70,
+      "offset": 3072,
+      "size": 34,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e6170705f76657273696f6e",
+      "text_utf8": "bshield.InternalReport.app_version"
+    },
+    {
+      "id": 71,
+      "offset": 3106,
+      "size": 47,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e457874726150726f70657274696573456e7472792e6b6579",
+      "text_utf8": "bshield.InternalReport.ExtraPropertiesEntry.key"
+    },
+    {
+      "id": 72,
+      "offset": 3153,
+      "size": 49,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e457874726150726f70657274696573456e7472792e76616c7565",
+      "text_utf8": "bshield.InternalReport.ExtraPropertiesEntry.value"
+    },
+    {
+      "id": 73,
+      "offset": 3202,
+      "size": 40,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e6170705f73686f72745f76657273696f6e",
+      "text_utf8": "bshield.InternalReport.app_short_version"
+    },
+    {
+      "id": 74,
+      "offset": 3242,
+      "size": 31,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e6275696c645f6964",
+      "text_utf8": "bshield.InternalReport.build_id"
+    },
+    {
+      "id": 75,
+      "offset": 3273,
+      "size": 37,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e736869656c645f76657273696f6e",
+      "text_utf8": "bshield.InternalReport.shield_version"
+    },
+    {
+      "id": 76,
+      "offset": 3310,
+      "size": 22,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f7274",
+      "text_utf8": "bshield.InternalReport"
+    },
+    {
+      "id": 77,
+      "offset": 3332,
+      "size": 25,
+      "decoded_hex": "62736869656c642e496e7465726e616c4368616c6c656e6765",
+      "text_utf8": "bshield.InternalChallenge"
+    },
+    {
+      "id": 78,
+      "offset": 3357,
+      "size": 29,
+      "decoded_hex": "62736869656c642e46616365526571756573742e6465766963655f6964",
+      "text_utf8": "bshield.FaceRequest.device_id"
+    },
+    {
+      "id": 79,
+      "offset": 3386,
+      "size": 34,
+      "decoded_hex": "62736869656c642e46616365526571756573742e736869656c645f76657273696f6e",
+      "text_utf8": "bshield.FaceRequest.shield_version"
+    },
+    {
+      "id": 80,
+      "offset": 3420,
+      "size": 19,
+      "decoded_hex": "62736869656c642e4661636552657175657374",
+      "text_utf8": "bshield.FaceRequest"
+    },
+    {
+      "id": 81,
+      "offset": 3439,
+      "size": 30,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e6465766963655f6964",
+      "text_utf8": "bshield.ShieldReport.device_id"
+    },
+    {
+      "id": 82,
+      "offset": 3469,
+      "size": 32,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e6465766963655f6e616d65",
+      "text_utf8": "bshield.ShieldReport.device_name"
+    },
+    {
+      "id": 83,
+      "offset": 3501,
+      "size": 31,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e6f735f76657273696f6e",
+      "text_utf8": "bshield.ShieldReport.os_version"
+    },
+    {
+      "id": 84,
+      "offset": 3532,
+      "size": 32,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e6170705f76657273696f6e",
+      "text_utf8": "bshield.ShieldReport.app_version"
+    },
+    {
+      "id": 85,
+      "offset": 3564,
+      "size": 45,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e457874726150726f70657274696573456e7472792e6b6579",
+      "text_utf8": "bshield.ShieldReport.ExtraPropertiesEntry.key"
+    },
+    {
+      "id": 86,
+      "offset": 3609,
+      "size": 47,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e457874726150726f70657274696573456e7472792e76616c7565",
+      "text_utf8": "bshield.ShieldReport.ExtraPropertiesEntry.value"
+    },
+    {
+      "id": 87,
+      "offset": 3656,
+      "size": 20,
+      "decoded_hex": "62736869656c642e536869656c645265706f7274",
+      "text_utf8": "bshield.ShieldReport"
+    },
+    {
+      "id": 88,
+      "offset": 3676,
+      "size": 33,
+      "decoded_hex": "62736869656c642e45787465726e616c436f6e6669672e7365727665725f75726c",
+      "text_utf8": "bshield.ExternalConfig.server_url"
+    },
+    {
+      "id": 89,
+      "offset": 3709,
+      "size": 37,
+      "decoded_hex": "62736869656c642e45787465726e616c436f6e6669672e62696e64696e675f646f6d61696e",
+      "text_utf8": "bshield.ExternalConfig.binding_domain"
+    },
+    {
+      "id": 90,
+      "offset": 3746,
+      "size": 32,
+      "decoded_hex": "62736869656c642e45787465726e616c436f6e6669672e62756e646c655f6964",
+      "text_utf8": "bshield.ExternalConfig.bundle_id"
+    },
+    {
+      "id": 91,
+      "offset": 3778,
+      "size": 37,
+      "decoded_hex": "62736869656c642e45787465726e616c436f6e6669672e6170695f726571756573745f6964",
+      "text_utf8": "bshield.ExternalConfig.api_request_id"
+    },
+    {
+      "id": 92,
+      "offset": 3815,
+      "size": 22,
+      "decoded_hex": "62736869656c642e45787465726e616c436f6e666967",
+      "text_utf8": "bshield.ExternalConfig"
+    },
+    {
+      "id": 93,
+      "offset": 3837,
+      "size": 23,
+      "decoded_hex": "62736869656c642e456e63727970746564436f6e666967",
+      "text_utf8": "bshield.EncryptedConfig"
+    },
+    {
+      "id": 94,
+      "offset": 3860,
+      "size": 29,
+      "decoded_hex": "62736869656c642e46696c6549642e66696c655f706174685f6c697374",
+      "text_utf8": "bshield.FileId.file_path_list"
+    },
+    {
+      "id": 95,
+      "offset": 3889,
+      "size": 14,
+      "decoded_hex": "62736869656c642e46696c654964",
+      "text_utf8": "bshield.FileId"
+    },
+    {
+      "id": 96,
+      "offset": 3903,
+      "size": 35,
+      "decoded_hex": "62736869656c642e44796c6449642e737573706963696f75735f6c6962726172696573",
+      "text_utf8": "bshield.DyldId.suspicious_libraries"
+    },
+    {
+      "id": 97,
+      "offset": 3938,
+      "size": 14,
+      "decoded_hex": "62736869656c642e44796c644964",
+      "text_utf8": "bshield.DyldId"
+    },
+    {
+      "id": 98,
+      "offset": 3952,
+      "size": 25,
+      "decoded_hex": "62736869656c642e55726c49642e75726c5f736368656d6573",
+      "text_utf8": "bshield.UrlId.url_schemes"
+    },
+    {
+      "id": 99,
+      "offset": 3977,
+      "size": 13,
+      "decoded_hex": "62736869656c642e55726c4964",
+      "text_utf8": "bshield.UrlId"
+    },
+    {
+      "id": 100,
+      "offset": 3990,
+      "size": 14,
+      "decoded_hex": "62736869656c642e486f73744964",
+      "text_utf8": "bshield.HostId"
+    },
+    {
+      "id": 101,
+      "offset": 4004,
+      "size": 32,
+      "decoded_hex": "62736869656c642e5265736f7572636549642e7265736f757263655f6c697374",
+      "text_utf8": "bshield.ResourceId.resource_list"
+    },
+    {
+      "id": 102,
+      "offset": 4036,
+      "size": 18,
+      "decoded_hex": "62736869656c642e5265736f757263654964",
+      "text_utf8": "bshield.ResourceId"
+    },
+    {
+      "id": 103,
+      "offset": 4054,
+      "size": 17,
+      "decoded_hex": "62736869656c642e52756c65456e747279",
+      "text_utf8": "bshield.RuleEntry"
+    },
+    {
+      "id": 104,
+      "offset": 4071,
+      "size": 17,
+      "decoded_hex": "62736869656c642e52756c655461626c65",
+      "text_utf8": "bshield.RuleTable"
+    },
+    {
+      "id": 105,
+      "offset": 4088,
+      "size": 28,
+      "decoded_hex": "62736869656c642e536869656c64526571756573742e737566666978",
+      "text_utf8": "bshield.ShieldRequest.suffix"
+    },
+    {
+      "id": 106,
+      "offset": 4116,
+      "size": 31,
+      "decoded_hex": "62736869656c642e536869656c64526571756573742e6465766963655f6964",
+      "text_utf8": "bshield.ShieldRequest.device_id"
+    },
+    {
+      "id": 107,
+      "offset": 4147,
+      "size": 28,
+      "decoded_hex": "62736869656c642e536869656c64526571756573742e6d6574686f64",
+      "text_utf8": "bshield.ShieldRequest.method"
+    },
+    {
+      "id": 108,
+      "offset": 4175,
+      "size": 36,
+      "decoded_hex": "62736869656c642e536869656c64526571756573742e736869656c645f76657273696f6e",
+      "text_utf8": "bshield.ShieldRequest.shield_version"
+    },
+    {
+      "id": 109,
+      "offset": 4211,
+      "size": 21,
+      "decoded_hex": "62736869656c642e536869656c6452657175657374",
+      "text_utf8": "bshield.ShieldRequest"
+    },
+    {
+      "id": 110,
+      "offset": 4232,
+      "size": 7,
+      "decoded_hex": "6b736372617368",
+      "text_utf8": "kscrash"
+    },
+    {
+      "id": 111,
+      "offset": 4239,
+      "size": 7,
+      "decoded_hex": "6b736372617368",
+      "text_utf8": "kscrash"
+    },
+    {
+      "id": 112,
+      "offset": 4246,
+      "size": 13,
+      "decoded_hex": "6b65726e2e686f73746e616d65",
+      "text_utf8": "kern.hostname"
+    },
+    {
+      "id": 113,
+      "offset": 4259,
+      "size": 11,
+      "decoded_hex": "6b65726e2e6f7374797065",
+      "text_utf8": "kern.ostype"
+    },
+    {
+      "id": 114,
+      "offset": 4270,
+      "size": 14,
+      "decoded_hex": "6b65726e2e6f7372656c65617365",
+      "text_utf8": "kern.osrelease"
+    },
+    {
+      "id": 115,
+      "offset": 4284,
+      "size": 12,
+      "decoded_hex": "6b65726e2e76657273696f6e",
+      "text_utf8": "kern.version"
+    },
+    {
+      "id": 116,
+      "offset": 4296,
+      "size": 14,
+      "decoded_hex": "6b65726e2e6f7376657273696f6e",
+      "text_utf8": "kern.osversion"
+    },
+    {
+      "id": 117,
+      "offset": 4310,
+      "size": 10,
+      "decoded_hex": "68772e6d616368696e65",
+      "text_utf8": "hw.machine"
+    },
+    {
+      "id": 118,
+      "offset": 4320,
+      "size": 8,
+      "decoded_hex": "68772e6d6f64656c",
+      "text_utf8": "hw.model"
+    },
+    {
+      "id": 119,
+      "offset": 4328,
+      "size": 10,
+      "decoded_hex": "68772e70726f64756374",
+      "text_utf8": "hw.product"
+    },
+    {
+      "id": 120,
+      "offset": 4338,
+      "size": 9,
+      "decoded_hex": "68772e746172676574",
+      "text_utf8": "hw.target"
+    },
+    {
+      "id": 121,
+      "offset": 4347,
+      "size": 2,
+      "decoded_hex": "3136",
+      "text_utf8": "16"
+    },
+    {
+      "id": 122,
+      "offset": 4349,
+      "size": 1,
+      "decoded_hex": "30",
+      "text_utf8": "0"
+    },
+    {
+      "id": 123,
+      "offset": 4350,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 124,
+      "offset": 4351,
+      "size": 1,
+      "decoded_hex": "31",
+      "text_utf8": "1"
+    },
+    {
+      "id": 125,
+      "offset": 4352,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 126,
+      "offset": 4353,
+      "size": 1,
+      "decoded_hex": "33",
+      "text_utf8": "3"
+    },
+    {
+      "id": 127,
+      "offset": 4354,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 128,
+      "offset": 4355,
+      "size": 1,
+      "decoded_hex": "31",
+      "text_utf8": "1"
+    },
+    {
+      "id": 129,
+      "offset": 4356,
+      "size": 1,
+      "decoded_hex": "33",
+      "text_utf8": "3"
+    },
+    {
+      "id": 130,
+      "offset": 4357,
+      "size": 1,
+      "decoded_hex": "34",
+      "text_utf8": "4"
+    },
+    {
+      "id": 131,
+      "offset": 4358,
+      "size": 1,
+      "decoded_hex": "35",
+      "text_utf8": "5"
+    },
+    {
+      "id": 132,
+      "offset": 4359,
+      "size": 3,
+      "decoded_hex": "646174",
+      "text_utf8": "dat"
+    },
+    {
+      "id": 133,
+      "offset": 4362,
+      "size": 10,
+      "decoded_hex": "6275696c642d696e666f",
+      "text_utf8": "build-info"
+    },
+    {
+      "id": 134,
+      "offset": 4372,
+      "size": 7,
+      "decoded_hex": "302e302e302e30",
+      "text_utf8": "0.0.0.0"
+    },
+    {
+      "id": 135,
+      "offset": 4379,
+      "size": 6,
+      "decoded_hex": "6f70656e6174",
+      "text_utf8": "openat"
+    },
+    {
+      "id": 136,
+      "offset": 4385,
+      "size": 5,
+      "decoded_hex": "61626f7274",
+      "text_utf8": "abort"
+    },
+    {
+      "id": 137,
+      "offset": 4390,
+      "size": 4,
+      "decoded_hex": "65786974",
+      "text_utf8": "exit"
+    },
+    {
+      "id": 138,
+      "offset": 4394,
+      "size": 5,
+      "decoded_hex": "5f65786974",
+      "text_utf8": "_exit"
+    },
+    {
+      "id": 139,
+      "offset": 4399,
+      "size": 4,
+      "decoded_hex": "72656164",
+      "text_utf8": "read"
+    },
+    {
+      "id": 140,
+      "offset": 4403,
+      "size": 5,
+      "decoded_hex": "6672656164",
+      "text_utf8": "fread"
+    },
+    {
+      "id": 141,
+      "offset": 4408,
+      "size": 5,
+      "decoded_hex": "666f70656e",
+      "text_utf8": "fopen"
+    },
+    {
+      "id": 142,
+      "offset": 4413,
+      "size": 14,
+      "decoded_hex": "707468726561645f637265617465",
+      "text_utf8": "pthread_create"
+    },
+    {
+      "id": 143,
+      "offset": 4427,
+      "size": 1,
+      "decoded_hex": "30",
+      "text_utf8": "0"
+    },
+    {
+      "id": 144,
+      "offset": 4428,
+      "size": 5,
+      "decoded_hex": "3237303432",
+      "text_utf8": "27042"
+    },
+    {
+      "id": 145,
+      "offset": 4433,
+      "size": 1,
+      "decoded_hex": "35",
+      "text_utf8": "5"
+    },
+    {
+      "id": 146,
+      "offset": 4434,
+      "size": 1,
+      "decoded_hex": "34",
+      "text_utf8": "4"
+    },
+    {
+      "id": 147,
+      "offset": 4435,
+      "size": 3,
+      "decoded_hex": "474554",
+      "text_utf8": "GET"
+    },
+    {
+      "id": 148,
+      "offset": 4438,
+      "size": 10,
+      "decoded_hex": "766d5f70726f74656374",
+      "text_utf8": "vm_protect"
+    },
+    {
+      "id": 149,
+      "offset": 4448,
+      "size": 2,
+      "decoded_hex": "3332",
+      "text_utf8": "32"
+    },
+    {
+      "id": 150,
+      "offset": 4450,
+      "size": 10,
+      "decoded_hex": "636f6e74726f6c6c6572",
+      "text_utf8": "controller"
+    },
+    {
+      "id": 151,
+      "offset": 4460,
+      "size": 3,
+      "decoded_hex": "313238",
+      "text_utf8": "128"
+    },
+    {
+      "id": 152,
+      "offset": 4463,
+      "size": 3,
+      "decoded_hex": "323433",
+      "text_utf8": "243"
+    },
+    {
+      "id": 153,
+      "offset": 4466,
+      "size": 4,
+      "decoded_hex": "32333935",
+      "text_utf8": "2395"
+    },
+    {
+      "id": 154,
+      "offset": 4470,
+      "size": 2,
+      "decoded_hex": "3f23",
+      "text_utf8": "?#"
+    },
+    {
+      "id": 155,
+      "offset": 4472,
+      "size": 2,
+      "decoded_hex": "3f23",
+      "text_utf8": "?#"
+    },
+    {
+      "id": 156,
+      "offset": 4474,
+      "size": 27,
+      "decoded_hex": "2f7573722f6c69622f6c69627375627374726174652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstrate.dylib"
+    },
+    {
+      "id": 157,
+      "offset": 4501,
+      "size": 18,
+      "decoded_hex": "2f66726964612d6167656e742e64796c6962",
+      "text_utf8": "/frida-agent.dylib"
+    },
+    {
+      "id": 158,
+      "offset": 4519,
+      "size": 28,
+      "decoded_hex": "2f7573722f6c69622f6c6962737562737469747574652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstitute.dylib"
+    },
+    {
+      "id": 159,
+      "offset": 4547,
+      "size": 41,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c6962726172696573",
+      "text_utf8": "/Library/MobileSubstrate/DynamicLibraries"
+    },
+    {
+      "id": 160,
+      "offset": 4588,
+      "size": 6,
+      "decoded_hex": "2f2e66696c65",
+      "text_utf8": "/.file"
+    },
+    {
+      "id": 161,
+      "offset": 4594,
+      "size": 5,
+      "decoded_hex": "7871736967",
+      "text_utf8": "xqsig"
+    },
+    {
+      "id": 162,
+      "offset": 4599,
+      "size": 6,
+      "decoded_hex": "7871636f6465",
+      "text_utf8": "xqcode"
+    },
+    {
+      "id": 163,
+      "offset": 4605,
+      "size": 10,
+      "decoded_hex": "7871706c6174666f726d",
+      "text_utf8": "xqplatform"
+    },
+    {
+      "id": 164,
+      "offset": 4615,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 165,
+      "offset": 4616,
+      "size": 6,
+      "decoded_hex": "7871636f6465",
+      "text_utf8": "xqcode"
+    },
+    {
+      "id": 166,
+      "offset": 4622,
+      "size": 10,
+      "decoded_hex": "7871706c6174666f726d",
+      "text_utf8": "xqplatform"
+    },
+    {
+      "id": 167,
+      "offset": 4632,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 168,
+      "offset": 4633,
+      "size": 4,
+      "decoded_hex": "504f5354",
+      "text_utf8": "POST"
+    },
+    {
+      "id": 169,
+      "offset": 4637,
+      "size": 5,
+      "decoded_hex": "7871736967",
+      "text_utf8": "xqsig"
+    },
+    {
+      "id": 170,
+      "offset": 4642,
+      "size": 6,
+      "decoded_hex": "7871636f6465",
+      "text_utf8": "xqcode"
+    },
+    {
+      "id": 171,
+      "offset": 4648,
+      "size": 10,
+      "decoded_hex": "7871706c6174666f726d",
+      "text_utf8": "xqplatform"
+    },
+    {
+      "id": 172,
+      "offset": 4658,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 173,
+      "offset": 4659,
+      "size": 6,
+      "decoded_hex": "7871636f6465",
+      "text_utf8": "xqcode"
+    },
+    {
+      "id": 174,
+      "offset": 4665,
+      "size": 10,
+      "decoded_hex": "7871706c6174666f726d",
+      "text_utf8": "xqplatform"
+    },
+    {
+      "id": 175,
+      "offset": 4675,
+      "size": 1,
+      "decoded_hex": "32",
+      "text_utf8": "2"
+    },
+    {
+      "id": 176,
+      "offset": 4676,
+      "size": 4,
+      "decoded_hex": "504f5354",
+      "text_utf8": "POST"
+    },
+    {
+      "id": 177,
+      "offset": 4680,
+      "size": 2,
+      "decoded_hex": "3337",
+      "text_utf8": "37"
+    },
+    {
+      "id": 178,
+      "offset": 4682,
+      "size": 7,
+      "decoded_hex": "62736869656c64",
+      "text_utf8": "bshield"
+    },
+    {
+      "id": 179,
+      "offset": 4689,
+      "size": 3,
+      "decoded_hex": "646174",
+      "text_utf8": "dat"
+    },
+    {
+      "id": 180,
+      "offset": 4692,
+      "size": 8,
+      "decoded_hex": "2d65787465726e2d",
+      "text_utf8": "-extern-"
+    },
+    {
+      "id": 181,
+      "offset": 4700,
+      "size": 1,
+      "decoded_hex": "2e",
+      "text_utf8": "."
+    },
+    {
+      "id": 182,
+      "offset": 4701,
+      "size": 1,
+      "decoded_hex": "2f",
+      "text_utf8": "/"
+    },
+    {
+      "id": 183,
+      "offset": 4702,
+      "size": 4,
+      "decoded_hex": "2e646174",
+      "text_utf8": ".dat"
+    },
+    {
+      "id": 184,
+      "offset": 4706,
+      "size": 24,
+      "decoded_hex": "6170706c69636174696f6e2f6f637465742d73747265616d",
+      "text_utf8": "application/octet-stream"
+    },
+    {
+      "id": 185,
+      "offset": 4730,
+      "size": 6,
+      "decoded_hex": "7a6c786b6d71",
+      "text_utf8": "zlxkmq"
+    },
+    {
+      "id": 186,
+      "offset": 4736,
+      "size": 13,
+      "decoded_hex": "52657369676e2062696e617279",
+      "text_utf8": "Resign binary"
+    },
+    {
+      "id": 187,
+      "offset": 4749,
+      "size": 7,
+      "decoded_hex": "486f6f6b696e67",
+      "text_utf8": "Hooking"
+    },
+    {
+      "id": 188,
+      "offset": 4756,
+      "size": 9,
+      "decoded_hex": "446562756767696e67",
+      "text_utf8": "Debugging"
+    },
+    {
+      "id": 189,
+      "offset": 4765,
+      "size": 17,
+      "decoded_hex": "4a61696c62726f6b656e20646576696365",
+      "text_utf8": "Jailbroken device"
+    },
+    {
+      "id": 190,
+      "offset": 4782,
+      "size": 6,
+      "decoded_hex": "7a6c786b6d76",
+      "text_utf8": "zlxkmv"
+    },
+    {
+      "id": 191,
+      "offset": 4788,
+      "size": 6,
+      "decoded_hex": "7178757a776c",
+      "text_utf8": "qxuzwl"
+    },
+    {
+      "id": 192,
+      "offset": 4794,
+      "size": 7,
+      "decoded_hex": "3f61707069643d",
+      "text_utf8": "?appid="
+    },
+    {
+      "id": 193,
+      "offset": 4801,
+      "size": 6,
+      "decoded_hex": "26636f64653d",
+      "text_utf8": "&code="
+    },
+    {
+      "id": 194,
+      "offset": 4807,
+      "size": 4,
+      "decoded_hex": "35303030",
+      "text_utf8": "5000"
+    },
+    {
+      "id": 195,
+      "offset": 4811,
+      "size": 1,
+      "decoded_hex": "31",
+      "text_utf8": "1"
+    },
+    {
+      "id": 196,
+      "offset": 4812,
+      "size": 1,
+      "decoded_hex": "33",
+      "text_utf8": "3"
+    },
+    {
+      "id": 197,
+      "offset": 4813,
+      "size": 1,
+      "decoded_hex": "34",
+      "text_utf8": "4"
+    },
+    {
+      "id": 198,
+      "offset": 4814,
+      "size": 1,
+      "decoded_hex": "35",
+      "text_utf8": "5"
+    },
+    {
+      "id": 199,
+      "offset": 4815,
+      "size": 3,
+      "decoded_hex": "313030",
+      "text_utf8": "100"
+    },
+    {
+      "id": 200,
+      "offset": 4818,
+      "size": 1,
+      "decoded_hex": "35",
+      "text_utf8": "5"
+    },
+    {
+      "id": 201,
+      "offset": 4819,
+      "size": 2,
+      "decoded_hex": "3231",
+      "text_utf8": "21"
+    },
+    {
+      "id": 202,
+      "offset": 4821,
+      "size": 2,
+      "decoded_hex": "3139",
+      "text_utf8": "19"
+    },
+    {
+      "id": 203,
+      "offset": 4823,
+      "size": 4,
+      "decoded_hex": "32333935",
+      "text_utf8": "2395"
+    },
+    {
+      "id": 204,
+      "offset": 4827,
+      "size": 3,
+      "decoded_hex": "323433",
+      "text_utf8": "243"
+    },
+    {
+      "id": 205,
+      "offset": 4830,
+      "size": 4,
+      "decoded_hex": "31313131",
+      "text_utf8": "1111"
+    },
+    {
+      "id": 206,
+      "offset": 4834,
+      "size": 3,
+      "decoded_hex": "313238",
+      "text_utf8": "128"
+    },
+    {
+      "id": 207,
+      "offset": 4837,
+      "size": 4,
+      "decoded_hex": "32333935",
+      "text_utf8": "2395"
+    },
+    {
+      "id": 208,
+      "offset": 4841,
+      "size": 24,
+      "decoded_hex": "6170706c69636174696f6e2f6f637465742d73747265616d",
+      "text_utf8": "application/octet-stream"
+    },
+    {
+      "id": 209,
+      "offset": 4865,
+      "size": 24,
+      "decoded_hex": "6170706c69636174696f6e2f6f637465742d73747265616d",
+      "text_utf8": "application/octet-stream"
+    },
+    {
+      "id": 210,
+      "offset": 4889,
+      "size": 8,
+      "decoded_hex": "7a637273766b6c6d",
+      "text_utf8": "zcrsvklm"
+    },
+    {
+      "id": 211,
+      "offset": 4897,
+      "size": 17,
+      "decoded_hex": "3930255e267873736b6a77504132262a5e",
+      "text_utf8": "90%^&xsskjwPA2&*^"
+    },
+    {
+      "id": 212,
+      "offset": 4914,
+      "size": 23,
+      "decoded_hex": "2f4170706c69636174696f6e732f5a656272612e617070",
+      "text_utf8": "/Applications/Zebra.app"
+    },
+    {
+      "id": 213,
+      "offset": 4937,
+      "size": 18,
+      "decoded_hex": "2f7573722f6c6962657865632f7a65627261",
+      "text_utf8": "/usr/libexec/zebra"
+    },
+    {
+      "id": 214,
+      "offset": 4955,
+      "size": 3,
+      "decoded_hex": "353034",
+      "text_utf8": "504"
+    },
+    {
+      "id": 215,
+      "offset": 4958,
+      "size": 8,
+      "decoded_hex": "2f7661722f746d70",
+      "text_utf8": "/var/tmp"
+    },
+    {
+      "id": 216,
+      "offset": 4966,
+      "size": 11,
+      "decoded_hex": "737562737472617465642d",
+      "text_utf8": "substrated-"
+    },
+    {
+      "id": 217,
+      "offset": 4977,
+      "size": 4,
+      "decoded_hex": "2e6c6f67",
+      "text_utf8": ".log"
+    },
+    {
+      "id": 218,
+      "offset": 4981,
+      "size": 9,
+      "decoded_hex": "63796469612e6c6f67",
+      "text_utf8": "cydia.log"
+    },
+    {
+      "id": 219,
+      "offset": 4990,
+      "size": 3,
+      "decoded_hex": "353036",
+      "text_utf8": "506"
+    },
+    {
+      "id": 220,
+      "offset": 4993,
+      "size": 7,
+      "decoded_hex": "2f7661722f6a62",
+      "text_utf8": "/var/jb"
+    },
+    {
+      "id": 221,
+      "offset": 5000,
+      "size": 65,
+      "decoded_hex": "2f7661722f6d6f62696c652f4c6962726172792f53706c617368426f6172642f536e617073686f74732f6f72672e636f6f6c737461722e53696c656f53746f7265",
+      "text_utf8": "/var/mobile/Library/SplashBoard/Snapshots/org.coolstar.SileoStore"
+    },
+    {
+      "id": 222,
+      "offset": 5065,
+      "size": 3,
+      "decoded_hex": "353038",
+      "text_utf8": "508"
+    },
+    {
+      "id": 223,
+      "offset": 5068,
+      "size": 31,
+      "decoded_hex": "2f646174612f4170706c69636174696f6e732f526f6f74486964652e617070",
+      "text_utf8": "/data/Applications/RootHide.app"
+    },
+    {
+      "id": 224,
+      "offset": 5099,
+      "size": 3,
+      "decoded_hex": "353131",
+      "text_utf8": "511"
+    },
+    {
+      "id": 225,
+      "offset": 5102,
+      "size": 23,
+      "decoded_hex": "2f4170706c69636174696f6e732f53696c656f2e617070",
+      "text_utf8": "/Applications/Sileo.app"
+    },
+    {
+      "id": 226,
+      "offset": 5125,
+      "size": 3,
+      "decoded_hex": "353033",
+      "text_utf8": "503"
+    },
+    {
+      "id": 227,
+      "offset": 5128,
+      "size": 13,
+      "decoded_hex": "2f7661722f6c6f672f64706b67",
+      "text_utf8": "/var/log/dpkg"
+    },
+    {
+      "id": 228,
+      "offset": 5141,
+      "size": 12,
+      "decoded_hex": "2f7661722f6c6f672f617074",
+      "text_utf8": "/var/log/apt"
+    },
+    {
+      "id": 229,
+      "offset": 5153,
+      "size": 3,
+      "decoded_hex": "353037",
+      "text_utf8": "507"
+    },
+    {
+      "id": 230,
+      "offset": 5156,
+      "size": 23,
+      "decoded_hex": "2f4170706c69636174696f6e732f43796469612e617070",
+      "text_utf8": "/Applications/Cydia.app"
+    },
+    {
+      "id": 231,
+      "offset": 5179,
+      "size": 22,
+      "decoded_hex": "2f707269766174652f7661722f6c69622f6379646961",
+      "text_utf8": "/private/var/lib/cydia"
+    },
+    {
+      "id": 232,
+      "offset": 5201,
+      "size": 14,
+      "decoded_hex": "2f7661722f6c69622f6379646961",
+      "text_utf8": "/var/lib/cydia"
+    },
+    {
+      "id": 233,
+      "offset": 5215,
+      "size": 18,
+      "decoded_hex": "2f7573722f6c6962657865632f6379646961",
+      "text_utf8": "/usr/libexec/cydia"
+    },
+    {
+      "id": 234,
+      "offset": 5233,
+      "size": 26,
+      "decoded_hex": "2f707269766174652f7661722f746d702f63796469612e6c6f67",
+      "text_utf8": "/private/var/tmp/cydia.log"
+    },
+    {
+      "id": 235,
+      "offset": 5259,
+      "size": 18,
+      "decoded_hex": "2f7661722f746d702f63796469612e6c6f67",
+      "text_utf8": "/var/tmp/cydia.log"
+    },
+    {
+      "id": 236,
+      "offset": 5277,
+      "size": 3,
+      "decoded_hex": "353031",
+      "text_utf8": "501"
+    },
+    {
+      "id": 237,
+      "offset": 5280,
+      "size": 9,
+      "decoded_hex": "2f62696e2f62617368",
+      "text_utf8": "/bin/bash"
+    },
+    {
+      "id": 238,
+      "offset": 5289,
+      "size": 14,
+      "decoded_hex": "2f7573722f7362696e2f73736864",
+      "text_utf8": "/usr/sbin/sshd"
+    },
+    {
+      "id": 239,
+      "offset": 5303,
+      "size": 12,
+      "decoded_hex": "2f7573722f62696e2f737368",
+      "text_utf8": "/usr/bin/ssh"
+    },
+    {
+      "id": 240,
+      "offset": 5315,
+      "size": 28,
+      "decoded_hex": "2f707269766174652f6574632f7373682f737368645f636f6e666967",
+      "text_utf8": "/private/etc/ssh/sshd_config"
+    },
+    {
+      "id": 241,
+      "offset": 5343,
+      "size": 20,
+      "decoded_hex": "2f6574632f7373682f737368645f636f6e666967",
+      "text_utf8": "/etc/ssh/sshd_config"
+    },
+    {
+      "id": 242,
+      "offset": 5363,
+      "size": 3,
+      "decoded_hex": "353035",
+      "text_utf8": "505"
+    },
+    {
+      "id": 243,
+      "offset": 5366,
+      "size": 20,
+      "decoded_hex": "2f7661722f6c69622f64706b672f737461747573",
+      "text_utf8": "/var/lib/dpkg/status"
+    },
+    {
+      "id": 244,
+      "offset": 5386,
+      "size": 3,
+      "decoded_hex": "353032",
+      "text_utf8": "502"
+    },
+    {
+      "id": 245,
+      "offset": 5389,
+      "size": 46,
+      "decoded_hex": "2f636f7265732f62696e7061636b2f4170706c69636174696f6e732f70616c657261316e4c6f616465722e617070",
+      "text_utf8": "/cores/binpack/Applications/palera1nLoader.app"
+    },
+    {
+      "id": 246,
+      "offset": 5435,
+      "size": 58,
+      "decoded_hex": "2f636f7265732f62696e7061636b2f4c6962726172792f4672616d65776f726b732f43796469615375627374726174652e6672616d65776f726b",
+      "text_utf8": "/cores/binpack/Library/Frameworks/CydiaSubstrate.framework"
+    },
+    {
+      "id": 247,
+      "offset": 5493,
+      "size": 3,
+      "decoded_hex": "353130",
+      "text_utf8": "510"
+    },
+    {
+      "id": 248,
+      "offset": 5496,
+      "size": 36,
+      "decoded_hex": "2f7661722f62696e7061636b2f4170706c69636174696f6e732f6c6f616465722e617070",
+      "text_utf8": "/var/binpack/Applications/loader.app"
+    },
+    {
+      "id": 249,
+      "offset": 5532,
+      "size": 3,
+      "decoded_hex": "353039",
+      "text_utf8": "509"
+    },
+    {
+      "id": 250,
+      "offset": 5535,
+      "size": 12,
+      "decoded_hex": "756e646563696d75733a2f2f",
+      "text_utf8": "undecimus://"
+    },
+    {
+      "id": 251,
+      "offset": 5547,
+      "size": 8,
+      "decoded_hex": "73696c656f3a2f2f",
+      "text_utf8": "sileo://"
+    },
+    {
+      "id": 252,
+      "offset": 5555,
+      "size": 7,
+      "decoded_hex": "7a6272613a2f2f",
+      "text_utf8": "zbra://"
+    },
+    {
+      "id": 253,
+      "offset": 5562,
+      "size": 8,
+      "decoded_hex": "66696c7a613a2f2f",
+      "text_utf8": "filza://"
+    },
+    {
+      "id": 254,
+      "offset": 5570,
+      "size": 12,
+      "decoded_hex": "756e646563696d75733a2f2f",
+      "text_utf8": "undecimus://"
+    },
+    {
+      "id": 255,
+      "offset": 5582,
+      "size": 8,
+      "decoded_hex": "73696c656f3a2f2f",
+      "text_utf8": "sileo://"
+    },
+    {
+      "id": 256,
+      "offset": 5590,
+      "size": 7,
+      "decoded_hex": "7a6272613a2f2f",
+      "text_utf8": "zbra://"
+    },
+    {
+      "id": 257,
+      "offset": 5597,
+      "size": 8,
+      "decoded_hex": "66696c7a613a2f2f",
+      "text_utf8": "filza://"
+    },
+    {
+      "id": 258,
+      "offset": 5605,
+      "size": 3,
+      "decoded_hex": "353132",
+      "text_utf8": "512"
+    },
+    {
+      "id": 259,
+      "offset": 5608,
+      "size": 1,
+      "decoded_hex": "35",
+      "text_utf8": "5"
+    },
+    {
+      "id": 260,
+      "offset": 5609,
+      "size": 21,
+      "decoded_hex": "44594c445f494e534552545f4c4942524152494553",
+      "text_utf8": "DYLD_INSERT_LIBRARIES"
+    },
+    {
+      "id": 261,
+      "offset": 5630,
+      "size": 21,
+      "decoded_hex": "44594c445f494e534552545f4c4942524152494553",
+      "text_utf8": "DYLD_INSERT_LIBRARIES"
+    },
+    {
+      "id": 262,
+      "offset": 5651,
+      "size": 3,
+      "decoded_hex": "333036",
+      "text_utf8": "306"
+    },
+    {
+      "id": 263,
+      "offset": 5654,
+      "size": 1,
+      "decoded_hex": "34",
+      "text_utf8": "4"
+    },
+    {
+      "id": 264,
+      "offset": 5655,
+      "size": 6,
+      "decoded_hex": "2e64796c6962",
+      "text_utf8": ".dylib"
+    },
+    {
+      "id": 265,
+      "offset": 5661,
+      "size": 10,
+      "decoded_hex": "2e6672616d65776f726b",
+      "text_utf8": ".framework"
+    },
+    {
+      "id": 266,
+      "offset": 5671,
+      "size": 12,
+      "decoded_hex": "2f6465762f66616b65766172",
+      "text_utf8": "/dev/fakevar"
+    },
+    {
+      "id": 267,
+      "offset": 5683,
+      "size": 3,
+      "decoded_hex": "333130",
+      "text_utf8": "310"
+    },
+    {
+      "id": 268,
+      "offset": 5686,
+      "size": 28,
+      "decoded_hex": "2f7573722f6c69622f6c6962737562737469747574652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstitute.dylib"
+    },
+    {
+      "id": 269,
+      "offset": 5714,
+      "size": 30,
+      "decoded_hex": "2f7573722f6c69622f6c6962737562737469747574652e302e64796c6962",
+      "text_utf8": "/usr/lib/libsubstitute.0.dylib"
+    },
+    {
+      "id": 270,
+      "offset": 5744,
+      "size": 36,
+      "decoded_hex": "2f4170706c69636174696f6e732f5375627374697475746553657474696e67732e617070",
+      "text_utf8": "/Applications/SubstituteSettings.app"
+    },
+    {
+      "id": 271,
+      "offset": 5780,
+      "size": 35,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c6962737562737469747574652e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libsubstitute.dylib"
+    },
+    {
+      "id": 272,
+      "offset": 5815,
+      "size": 37,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c6962737562737469747574652e302e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libsubstitute.0.dylib"
+    },
+    {
+      "id": 273,
+      "offset": 5852,
+      "size": 43,
+      "decoded_hex": "2f7661722f6a622f4170706c69636174696f6e732f5375627374697475746553657474696e67732e617070",
+      "text_utf8": "/var/jb/Applications/SubstituteSettings.app"
+    },
+    {
+      "id": 274,
+      "offset": 5895,
+      "size": 3,
+      "decoded_hex": "333034",
+      "text_utf8": "304"
+    },
+    {
+      "id": 275,
+      "offset": 5898,
+      "size": 3,
+      "decoded_hex": "333031",
+      "text_utf8": "301"
+    },
+    {
+      "id": 276,
+      "offset": 5901,
+      "size": 27,
+      "decoded_hex": "2f7573722f6c69622f6c6962626c61636b6a61636b2e64796c6962",
+      "text_utf8": "/usr/lib/libblackjack.dylib"
+    },
+    {
+      "id": 277,
+      "offset": 5928,
+      "size": 34,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c6962626c61636b6a61636b2e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libblackjack.dylib"
+    },
+    {
+      "id": 278,
+      "offset": 5962,
+      "size": 64,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c69627261726965732f6c6962686f6f6b6572737570706f72742e64796c6962",
+      "text_utf8": "/Library/MobileSubstrate/DynamicLibraries/libhookersupport.dylib"
+    },
+    {
+      "id": 279,
+      "offset": 6026,
+      "size": 71,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c69627261726965732f6c6962686f6f6b6572737570706f72742e64796c6962",
+      "text_utf8": "/var/jb/Library/MobileSubstrate/DynamicLibraries/libhookersupport.dylib"
+    },
+    {
+      "id": 280,
+      "offset": 6097,
+      "size": 3,
+      "decoded_hex": "333037",
+      "text_utf8": "307"
+    },
+    {
+      "id": 281,
+      "offset": 6100,
+      "size": 7,
+      "decoded_hex": "302e302e302e30",
+      "text_utf8": "0.0.0.0"
+    },
+    {
+      "id": 282,
+      "offset": 6107,
+      "size": 3,
+      "decoded_hex": "333132",
+      "text_utf8": "312"
+    },
+    {
+      "id": 283,
+      "offset": 6110,
+      "size": 1,
+      "decoded_hex": "30",
+      "text_utf8": "0"
+    },
+    {
+      "id": 284,
+      "offset": 6111,
+      "size": 5,
+      "decoded_hex": "3237303432",
+      "text_utf8": "27042"
+    },
+    {
+      "id": 285,
+      "offset": 6116,
+      "size": 44,
+      "decoded_hex": "2f4c6962726172792f4672616d65776f726b732f43796469615375627374726174652e6672616d65776f726b",
+      "text_utf8": "/Library/Frameworks/CydiaSubstrate.framework"
+    },
+    {
+      "id": 286,
+      "offset": 6160,
+      "size": 46,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f4d6f62696c655375627374726174652e64796c6962",
+      "text_utf8": "/Library/MobileSubstrate/MobileSubstrate.dylib"
+    },
+    {
+      "id": 287,
+      "offset": 6206,
+      "size": 27,
+      "decoded_hex": "2f7573722f6c69622f6c69627375627374726174652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstrate.dylib"
+    },
+    {
+      "id": 288,
+      "offset": 6233,
+      "size": 51,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4672616d65776f726b732f43796469615375627374726174652e6672616d65776f726b",
+      "text_utf8": "/var/jb/Library/Frameworks/CydiaSubstrate.framework"
+    },
+    {
+      "id": 289,
+      "offset": 6284,
+      "size": 53,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4d6f62696c655375627374726174652f4d6f62696c655375627374726174652e64796c6962",
+      "text_utf8": "/var/jb/Library/MobileSubstrate/MobileSubstrate.dylib"
+    },
+    {
+      "id": 290,
+      "offset": 6337,
+      "size": 34,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c69627375627374726174652e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libsubstrate.dylib"
+    },
+    {
+      "id": 291,
+      "offset": 6371,
+      "size": 3,
+      "decoded_hex": "333033",
+      "text_utf8": "303"
+    },
+    {
+      "id": 292,
+      "offset": 6374,
+      "size": 25,
+      "decoded_hex": "2f7573722f6c69622f6c6962637963726970742e64796c6962",
+      "text_utf8": "/usr/lib/libcycript.dylib"
+    },
+    {
+      "id": 293,
+      "offset": 6399,
+      "size": 16,
+      "decoded_hex": "2f7573722f62696e2f63796372697074",
+      "text_utf8": "/usr/bin/cycript"
+    },
+    {
+      "id": 294,
+      "offset": 6415,
+      "size": 32,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c6962637963726970742e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libcycript.dylib"
+    },
+    {
+      "id": 295,
+      "offset": 6447,
+      "size": 23,
+      "decoded_hex": "2f7661722f6a622f7573722f62696e2f63796372697074",
+      "text_utf8": "/var/jb/usr/bin/cycript"
+    },
+    {
+      "id": 296,
+      "offset": 6470,
+      "size": 3,
+      "decoded_hex": "333039",
+      "text_utf8": "309"
+    },
+    {
+      "id": 297,
+      "offset": 6473,
+      "size": 27,
+      "decoded_hex": "2f7573722f6c69622f6c69627375627374726174652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstrate.dylib"
+    },
+    {
+      "id": 298,
+      "offset": 6500,
+      "size": 18,
+      "decoded_hex": "2f66726964612d6167656e742e64796c6962",
+      "text_utf8": "/frida-agent.dylib"
+    },
+    {
+      "id": 299,
+      "offset": 6518,
+      "size": 28,
+      "decoded_hex": "2f7573722f6c69622f6c6962737562737469747574652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstitute.dylib"
+    },
+    {
+      "id": 300,
+      "offset": 6546,
+      "size": 41,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c6962726172696573",
+      "text_utf8": "/Library/MobileSubstrate/DynamicLibraries"
+    },
+    {
+      "id": 301,
+      "offset": 6587,
+      "size": 6,
+      "decoded_hex": "2f2e66696c65",
+      "text_utf8": "/.file"
+    },
+    {
+      "id": 302,
+      "offset": 6593,
+      "size": 3,
+      "decoded_hex": "333035",
+      "text_utf8": "305"
+    },
+    {
+      "id": 303,
+      "offset": 6596,
+      "size": 44,
+      "decoded_hex": "2f4c6962726172792f4c61756e63684461656d6f6e732f72652e66726964612e7365727665722e706c697374",
+      "text_utf8": "/Library/LaunchDaemons/re.frida.server.plist"
+    },
+    {
+      "id": 304,
+      "offset": 6640,
+      "size": 51,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4c61756e63684461656d6f6e732f72652e66726964612e7365727665722e706c697374",
+      "text_utf8": "/var/jb/Library/LaunchDaemons/re.frida.server.plist"
+    },
+    {
+      "id": 305,
+      "offset": 6691,
+      "size": 32,
+      "decoded_hex": "2f7573722f6c69622f66726964612f66726964612d6167656e742e64796c6962",
+      "text_utf8": "/usr/lib/frida/frida-agent.dylib"
+    },
+    {
+      "id": 306,
+      "offset": 6723,
+      "size": 39,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f66726964612f66726964612d6167656e742e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/frida/frida-agent.dylib"
+    },
+    {
+      "id": 307,
+      "offset": 6762,
+      "size": 22,
+      "decoded_hex": "2f7573722f7362696e2f66726964612d736572766572",
+      "text_utf8": "/usr/sbin/frida-server"
+    },
+    {
+      "id": 308,
+      "offset": 6784,
+      "size": 29,
+      "decoded_hex": "2f7661722f6a622f7573722f7362696e2f66726964612d736572766572",
+      "text_utf8": "/var/jb/usr/sbin/frida-server"
+    },
+    {
+      "id": 309,
+      "offset": 6813,
+      "size": 3,
+      "decoded_hex": "333032",
+      "text_utf8": "302"
+    },
+    {
+      "id": 310,
+      "offset": 6816,
+      "size": 4,
+      "decoded_hex": "37313533",
+      "text_utf8": "7153"
+    },
+    {
+      "id": 311,
+      "offset": 6820,
+      "size": 27,
+      "decoded_hex": "2f7573722f6c69622f6c69627375627374726174652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstrate.dylib"
+    },
+    {
+      "id": 312,
+      "offset": 6847,
+      "size": 34,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c69627375627374726174652e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libsubstrate.dylib"
+    },
+    {
+      "id": 313,
+      "offset": 6881,
+      "size": 46,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f4d6f62696c655375627374726174652e64796c6962",
+      "text_utf8": "/Library/MobileSubstrate/MobileSubstrate.dylib"
+    },
+    {
+      "id": 314,
+      "offset": 6927,
+      "size": 53,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4d6f62696c655375627374726174652f4d6f62696c655375627374726174652e64796c6962",
+      "text_utf8": "/var/jb/Library/MobileSubstrate/MobileSubstrate.dylib"
+    },
+    {
+      "id": 315,
+      "offset": 6980,
+      "size": 28,
+      "decoded_hex": "2f7573722f6c69622f6c6962737562737469747574652e64796c6962",
+      "text_utf8": "/usr/lib/libsubstitute.dylib"
+    },
+    {
+      "id": 316,
+      "offset": 7008,
+      "size": 35,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c6962737562737469747574652e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libsubstitute.dylib"
+    },
+    {
+      "id": 317,
+      "offset": 7043,
+      "size": 32,
+      "decoded_hex": "2f7573722f6c69622f66726964612f66726964612d6167656e742e64796c6962",
+      "text_utf8": "/usr/lib/frida/frida-agent.dylib"
+    },
+    {
+      "id": 318,
+      "offset": 7075,
+      "size": 39,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f66726964612f66726964612d6167656e742e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/frida/frida-agent.dylib"
+    },
+    {
+      "id": 319,
+      "offset": 7114,
+      "size": 27,
+      "decoded_hex": "2f7573722f6c69622f6c6962626c61636b6a61636b2e64796c6962",
+      "text_utf8": "/usr/lib/libblackjack.dylib"
+    },
+    {
+      "id": 320,
+      "offset": 7141,
+      "size": 34,
+      "decoded_hex": "2f7661722f6a622f7573722f6c69622f6c6962626c61636b6a61636b2e64796c6962",
+      "text_utf8": "/var/jb/usr/lib/libblackjack.dylib"
+    },
+    {
+      "id": 321,
+      "offset": 7175,
+      "size": 64,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c69627261726965732f6c6962686f6f6b6572737570706f72742e64796c6962",
+      "text_utf8": "/Library/MobileSubstrate/DynamicLibraries/libhookersupport.dylib"
+    },
+    {
+      "id": 322,
+      "offset": 7239,
+      "size": 71,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c69627261726965732f6c6962686f6f6b6572737570706f72742e64796c6962",
+      "text_utf8": "/var/jb/Library/MobileSubstrate/DynamicLibraries/libhookersupport.dylib"
+    },
+    {
+      "id": 323,
+      "offset": 7310,
+      "size": 3,
+      "decoded_hex": "333131",
+      "text_utf8": "311"
+    },
+    {
+      "id": 324,
+      "offset": 7313,
+      "size": 41,
+      "decoded_hex": "2f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c6962726172696573",
+      "text_utf8": "/Library/MobileSubstrate/DynamicLibraries"
+    },
+    {
+      "id": 325,
+      "offset": 7354,
+      "size": 48,
+      "decoded_hex": "2f7661722f6a622f4c6962726172792f4d6f62696c655375627374726174652f44796e616d69634c6962726172696573",
+      "text_utf8": "/var/jb/Library/MobileSubstrate/DynamicLibraries"
+    },
+    {
+      "id": 326,
+      "offset": 7402,
+      "size": 3,
+      "decoded_hex": "333038",
+      "text_utf8": "308"
+    },
+    {
+      "id": 327,
+      "offset": 7405,
+      "size": 3,
+      "decoded_hex": "313032",
+      "text_utf8": "102"
+    },
+    {
+      "id": 328,
+      "offset": 7408,
+      "size": 3,
+      "decoded_hex": "313031",
+      "text_utf8": "101"
+    },
+    {
+      "id": 329,
+      "offset": 7411,
+      "size": 11,
+      "decoded_hex": "5f54726f6c6c53746f7265",
+      "text_utf8": "_TrollStore"
+    },
+    {
+      "id": 330,
+      "offset": 7422,
+      "size": 3,
+      "decoded_hex": "313033",
+      "text_utf8": "103"
+    },
+    {
+      "id": 331,
+      "offset": 7425,
+      "size": 3,
+      "decoded_hex": "343031",
+      "text_utf8": "401"
+    },
+    {
+      "id": 332,
+      "offset": 7428,
+      "size": 1,
+      "decoded_hex": "30",
+      "text_utf8": "0"
+    },
+    {
+      "id": 333,
+      "offset": 7429,
+      "size": 1,
+      "decoded_hex": "31",
+      "text_utf8": "1"
+    },
+    {
+      "id": 334,
+      "offset": 7430,
+      "size": 1,
+      "decoded_hex": "31",
+      "text_utf8": "1"
+    },
+    {
+      "id": 335,
+      "offset": 7431,
+      "size": 3,
+      "decoded_hex": "323536",
+      "text_utf8": "256"
+    },
+    {
+      "id": 336,
+      "offset": 7434,
+      "size": 12,
+      "decoded_hex": "73797363746c62796e616d65",
+      "text_utf8": "sysctlbyname"
+    },
+    {
+      "id": 337,
+      "offset": 7446,
+      "size": 13,
+      "decoded_hex": "68772e63707573756274797065",
+      "text_utf8": "hw.cpusubtype"
+    },
+    {
+      "id": 338,
+      "offset": 7459,
+      "size": 10,
+      "decoded_hex": "68772e63707574797065",
+      "text_utf8": "hw.cputype"
+    },
+    {
+      "id": 339,
+      "offset": 7469,
+      "size": 8,
+      "decoded_hex": "656d626564646564",
+      "text_utf8": "embedded"
+    },
+    {
+      "id": 340,
+      "offset": 7477,
+      "size": 15,
+      "decoded_hex": "6d6f62696c6570726f766973696f6e",
+      "text_utf8": "mobileprovision"
+    },
+    {
+      "id": 341,
+      "offset": 7492,
+      "size": 3,
+      "decoded_hex": "747874",
+      "text_utf8": "txt"
+    },
+    {
+      "id": 342,
+      "offset": 7495,
+      "size": 14,
+      "decoded_hex": "6275696c642d696e666f2d75726c",
+      "text_utf8": "build-info-url"
+    },
+    {
+      "id": 343,
+      "offset": 7509,
+      "size": 15,
+      "decoded_hex": "434642756e646c6556657273696f6e",
+      "text_utf8": "CFBundleVersion"
+    },
+    {
+      "id": 344,
+      "offset": 7524,
+      "size": 26,
+      "decoded_hex": "434642756e646c6553686f727456657273696f6e537472696e67",
+      "text_utf8": "CFBundleShortVersionString"
+    },
+    {
+      "id": 345,
+      "offset": 7550,
+      "size": 9,
+      "decoded_hex": "446174616261736573",
+      "text_utf8": "Databases"
+    },
+    {
+      "id": 346,
+      "offset": 7559,
+      "size": 15,
+      "decoded_hex": "5a616c6f506179507269766174655f",
+      "text_utf8": "ZaloPayPrivate_"
+    },
+    {
+      "id": 347,
+      "offset": 7574,
+      "size": 3,
+      "decoded_hex": "2e6462",
+      "text_utf8": ".db"
+    },
+    {
+      "id": 348,
+      "offset": 7577,
+      "size": 22,
+      "decoded_hex": "5a616c6f506179507269766174655f282e2a292e6462",
+      "text_utf8": "ZaloPayPrivate_(.*).db"
+    },
+    {
+      "id": 349,
+      "offset": 7599,
+      "size": 7,
+      "decoded_hex": "757365725f6964",
+      "text_utf8": "user_id"
+    },
+    {
+      "id": 350,
+      "offset": 7606,
+      "size": 21,
+      "decoded_hex": "62736869656c642e536869656c6452657175657374",
+      "text_utf8": "bshield.ShieldRequest"
+    },
+    {
+      "id": 351,
+      "offset": 7627,
+      "size": 14,
+      "decoded_hex": "62736869656c642e46696c654964",
+      "text_utf8": "bshield.FileId"
+    },
+    {
+      "id": 352,
+      "offset": 7641,
+      "size": 14,
+      "decoded_hex": "62736869656c642e44796c644964",
+      "text_utf8": "bshield.DyldId"
+    },
+    {
+      "id": 353,
+      "offset": 7655,
+      "size": 13,
+      "decoded_hex": "62736869656c642e55726c4964",
+      "text_utf8": "bshield.UrlId"
+    },
+    {
+      "id": 354,
+      "offset": 7668,
+      "size": 14,
+      "decoded_hex": "62736869656c642e486f73744964",
+      "text_utf8": "bshield.HostId"
+    },
+    {
+      "id": 355,
+      "offset": 7682,
+      "size": 18,
+      "decoded_hex": "62736869656c642e5265736f757263654964",
+      "text_utf8": "bshield.ResourceId"
+    },
+    {
+      "id": 356,
+      "offset": 7700,
+      "size": 17,
+      "decoded_hex": "62736869656c642e52756c65456e747279",
+      "text_utf8": "bshield.RuleEntry"
+    },
+    {
+      "id": 357,
+      "offset": 7717,
+      "size": 17,
+      "decoded_hex": "62736869656c642e52756c655461626c65",
+      "text_utf8": "bshield.RuleTable"
+    },
+    {
+      "id": 358,
+      "offset": 7734,
+      "size": 14,
+      "decoded_hex": "62736869656c642e436f6e666967",
+      "text_utf8": "bshield.Config"
+    },
+    {
+      "id": 359,
+      "offset": 7748,
+      "size": 45,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e457874726150726f70657274696573456e7472792e6b6579",
+      "text_utf8": "bshield.ShieldReport.ExtraPropertiesEntry.key"
+    },
+    {
+      "id": 360,
+      "offset": 7793,
+      "size": 47,
+      "decoded_hex": "62736869656c642e536869656c645265706f72742e457874726150726f70657274696573456e7472792e76616c7565",
+      "text_utf8": "bshield.ShieldReport.ExtraPropertiesEntry.value"
+    },
+    {
+      "id": 361,
+      "offset": 7840,
+      "size": 20,
+      "decoded_hex": "62736869656c642e536869656c645265706f7274",
+      "text_utf8": "bshield.ShieldReport"
+    },
+    {
+      "id": 362,
+      "offset": 7860,
+      "size": 15,
+      "decoded_hex": "62736869656c642e506f696e746572",
+      "text_utf8": "bshield.Pointer"
+    },
+    {
+      "id": 363,
+      "offset": 7875,
+      "size": 47,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e457874726150726f70657274696573456e7472792e6b6579",
+      "text_utf8": "bshield.InternalReport.ExtraPropertiesEntry.key"
+    },
+    {
+      "id": 364,
+      "offset": 7922,
+      "size": 49,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f72742e457874726150726f70657274696573456e7472792e76616c7565",
+      "text_utf8": "bshield.InternalReport.ExtraPropertiesEntry.value"
+    },
+    {
+      "id": 365,
+      "offset": 7971,
+      "size": 22,
+      "decoded_hex": "62736869656c642e496e7465726e616c5265706f7274",
+      "text_utf8": "bshield.InternalReport"
+    },
+    {
+      "id": 366,
+      "offset": 7993,
+      "size": 25,
+      "decoded_hex": "62736869656c642e496e7465726e616c4368616c6c656e6765",
+      "text_utf8": "bshield.InternalChallenge"
+    },
+    {
+      "id": 367,
+      "offset": 8018,
+      "size": 22,
+      "decoded_hex": "62736869656c642e45787465726e616c436f6e666967",
+      "text_utf8": "bshield.ExternalConfig"
+    },
+    {
+      "id": 368,
+      "offset": 8040,
+      "size": 23,
+      "decoded_hex": "62736869656c642e456e63727970746564436f6e666967",
+      "text_utf8": "bshield.EncryptedConfig"
+    },
+    {
+      "id": 369,
+      "offset": 8063,
+      "size": 16,
+      "decoded_hex": "62736869656c642e4465766963654964",
+      "text_utf8": "bshield.DeviceId"
+    },
+    {
+      "id": 370,
+      "offset": 8079,
+      "size": 15,
+      "decoded_hex": "62736869656c642e42617474657279",
+      "text_utf8": "bshield.Battery"
+    },
+    {
+      "id": 371,
+      "offset": 8094,
+      "size": 11,
+      "decoded_hex": "62736869656c642e437075",
+      "text_utf8": "bshield.Cpu"
+    },
+    {
+      "id": 372,
+      "offset": 8105,
+      "size": 14,
+      "decoded_hex": "62736869656c642e53637265656e",
+      "text_utf8": "bshield.Screen"
+    },
+    {
+      "id": 373,
+      "offset": 8119,
+      "size": 13,
+      "decoded_hex": "62736869656c642e536f756e64",
+      "text_utf8": "bshield.Sound"
+    },
+    {
+      "id": 374,
+      "offset": 8132,
+      "size": 18,
+      "decoded_hex": "62736869656c642e53797374656d496e666f",
+      "text_utf8": "bshield.SystemInfo"
+    },
+    {
+      "id": 375,
+      "offset": 8150,
+      "size": 15,
+      "decoded_hex": "62736869656c642e53746f72616765",
+      "text_utf8": "bshield.Storage"
+    },
+    {
+      "id": 376,
+      "offset": 8165,
+      "size": 15,
+      "decoded_hex": "62736869656c642e4f534275696c64",
+      "text_utf8": "bshield.OSBuild"
+    },
+    {
+      "id": 377,
+      "offset": 8180,
+      "size": 24,
+      "decoded_hex": "62736869656c642e4e6574776f726b496e74657266616365",
+      "text_utf8": "bshield.NetworkInterface"
+    },
+    {
+      "id": 378,
+      "offset": 8204,
+      "size": 15,
+      "decoded_hex": "62736869656c642e4e6574776f726b",
+      "text_utf8": "bshield.Network"
+    },
+    {
+      "id": 379,
+      "offset": 8219,
+      "size": 23,
+      "decoded_hex": "62736869656c642e506572736f6e616c697a6174696f6e",
+      "text_utf8": "bshield.Personalization"
+    },
+    {
+      "id": 380,
+      "offset": 8242,
+      "size": 25,
+      "decoded_hex": "62736869656c642e446576696365496e666f726d6174696f6e",
+      "text_utf8": "bshield.DeviceInformation"
+    },
+    {
+      "id": 381,
+      "offset": 8267,
+      "size": 19,
+      "decoded_hex": "62736869656c642e4661636552657175657374",
+      "text_utf8": "bshield.FaceRequest"
+    },
+    {
+      "id": 382,
+      "offset": 8286,
+      "size": 21,
+      "decoded_hex": "62736869656c642e456e6372797074656444617461",
+      "text_utf8": "bshield.EncryptedData"
+    },
+    {
+      "id": 383,
+      "offset": 8307,
+      "size": 22,
+      "decoded_hex": "62736869656c642e4e6574776f726b42696e64696e67",
+      "text_utf8": "bshield.NetworkBinding"
+    },
+    {
+      "id": 384,
+      "offset": 8329,
+      "size": 5,
+      "decoded_hex": "494e505554",
+      "text_utf8": "INPUT"
+    },
+    {
+      "id": 385,
+      "offset": 8334,
+      "size": 10,
+      "decoded_hex": "32313437343833363437",
+      "text_utf8": "2147483647"
+    },
+    {
+      "id": 386,
+      "offset": 8344,
+      "size": 17,
+      "decoded_hex": "5f64796c645f696d6167655f636f756e74",
+      "text_utf8": "_dyld_image_count"
+    },
+    {
+      "id": 387,
+      "offset": 8361,
+      "size": 20,
+      "decoded_hex": "5f64796c645f6765745f696d6167655f6e616d65",
+      "text_utf8": "_dyld_get_image_name"
+    },
+    {
+      "id": 388,
+      "offset": 8381,
+      "size": 28,
+      "decoded_hex": "5f64796c645f6765745f696d6167655f766d616464725f736c696465",
+      "text_utf8": "_dyld_get_image_vmaddr_slide"
+    },
+    {
+      "id": 389,
+      "offset": 8409,
+      "size": 22,
+      "decoded_hex": "5f64796c645f6765745f696d6167655f686561646572",
+      "text_utf8": "_dyld_get_image_header"
+    },
+    {
+      "id": 390,
+      "offset": 8431,
+      "size": 22,
+      "decoded_hex": "5f64796c645f6765745f696d6167655f686561646572",
+      "text_utf8": "_dyld_get_image_header"
+    }
+  ]
+}

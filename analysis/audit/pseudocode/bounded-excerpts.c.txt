@@ -1,0 +1,99 @@
+// audit-giants/0x388214_0x388214.c lines 2862-2870 (excerpt)
+  v775 = sub_4DCC(a1) - 16; /*0x388298*/
+  v774 = sub_4DEC(a1, a2: v775); /*0x3882ac*/
+  v776 = v775 - 81; /*0x3882b8*/
+  v773 = sub_4E10(a1); /*0x3882c4*/
+  v772 = sub_4DEC(a1, a2: 81); /*0x3882dc*/
+  v2710 = 0; /*0x3882f4*/
+  v814 = v2711; /*0x388304*/
+  v813 = &v2710; /*0x388308*/
+  v820 = v2711; /*0x388314*/
+
+// audit-giants/0x388214_0x388214.c lines 11824-11838 (excerpt)
+    {
+      v802 = -1; /*0x39f9f0*/
+    }
+    v779 = v802; /*0x3a03f8*/
+  }
+  memset(__b: v2713, __c: 0, __len: sizeof(v2713)); /*0x3a0410*/
+  if ( v779 != 0 ) /*0x3a0418*/
+    v792 = -1; /*0x3a0434*/
+  else
+    v792 = 0; /*0x3a0424*/
+  v666 = v792 == 0; /*0x3a044c*/
+  *a2 = 81; /*0x3a046c*/
+  return v666; /*0x3a04b0*/
+}
+
+// audit-giants/0x529fc_0x529fc.c lines 2880-2902 (excerpt)
+  _BYTE v2885[24]; // [xsp+4978h] [xbp-88h] BYREF
+  _BYTE v2886[24]; // [xsp+4990h] [xbp-70h] BYREF
+  _BYTE v2887[24]; // [xsp+49A8h] [xbp-58h] BYREF
+  _BYTE v2888[24]; // [xsp+49C0h] [xbp-40h] BYREF
+  __int64 v2889; // [xsp+49D8h] [xbp-28h] BYREF
+  __int64 v2890; // [xsp+49E0h] [xbp-20h] BYREF
+
+  v797 = a2; /*0x52a48*/
+  v796 = a1; /*0x52a4c*/
+  if ( *(_BYTE *)(a1 + 12) != 67 ) /*0x52a60*/
+    return sub_B1A38(a1: a2); /*0x52a60*/
+  if ( *(_DWORD *)(a1 + 8) == 1 ) /*0x52a80*/
+  {
+    if ( (unsigned __int64)sub_4DCC(a1: (_QWORD *)(a1 + 80)) < 0x61 ) /*0x52a98*/
+      return sub_B1A38(a1: a2); /*0x52a70*/
+    v795 = sub_4DEC(a1: (_QWORD *)(a1 + 80), a2: 81); /*0x52ac0*/
+    v3 = sub_4DCC(a1: (_QWORD *)(a1 + 80)); /*0x52ad0*/
+    v794 = sub_4DEC(a1: (_QWORD *)(a1 + 80), a2: v3 - 16); /*0x52ae8*/
+    v793 = sub_4DCC(a1: (_QWORD *)(a1 + 80)) - 97; /*0x52b00*/
+    v810 = sub_4E10(a1: (_QWORD *)(a1 + 568)); /*0x52b2c*/
+    v809 = sub_4E10(a1: (_QWORD *)(a1 + 80)); /*0x52b30*/
+    v808 = 0; /*0x52b34*/
+    v807 = 0; /*0x52b38*/
+
+// audit-more/0x3a7200_0x3a7200.c lines 56-76 (excerpt)
+  unsigned int v55; // [xsp+1C0h] [xbp-20h]
+  unsigned int v56; // [xsp+1C4h] [xbp-1Ch]
+
+  v14 = a1; /*0x3a7230*/
+  v13 = 109; /*0x3a7238*/
+  v1 = sub_93F8C(); /*0x3a723c*/
+  sub_94104(a1: v1, a2: 0, a3: (__int64)v12); /*0x3a724c*/
+  v2 = sub_1094C(a1: (__int64)v12); /*0x3a7254*/
+  v9 = sub_3A0924(a1: v2); /*0x3a7264*/
+  sub_10964(a1: (__int64)v12); /*0x3a7268*/
+  if ( (v9 & 1) == 0 ) /*0x3a7270*/
+    return sub_10990(a1); /*0x3a727c*/
+  v4 = sub_93F8C(); /*0x3a7284*/
+  sub_94104(a1: v4, a2: 0, a3: (__int64)v10); /*0x3a7294*/
+  v5 = sub_1094C(a1: (__int64)v10); /*0x3a729c*/
+  v20 = v11; /*0x3a72ac*/
+  v19 = v5; /*0x3a72b0*/
+  v18 = v13; /*0x3a72b4*/
+  v7 = v5; /*0x3a72bc*/
+  v17 = *(_DWORD *)sub_11020(a1: (_QWORD *)(v5 + 104), a2: v13); /*0x3a72d8*/
+  v16 = *(_DWORD *)sub_11020(a1: (_QWORD *)(v7 + 104), a2: v18 + 1); /*0x3a72f8*/
+
+// audit-giants/0x54bc_0x54bc.c lines 718-740 (excerpt)
+    v296 = 1; /*0x6048*/
+    sub_10964(a1: (__int64)v151); /*0x606c*/
+    v150 = ((__int64 (*)(void))sub_BD84)(); /*0x6084*/
+    v149 = sub_BE2C(a1: v152); /*0x608c*/
+    sub_109BC(a1: &v120, a2: v150, a3: v149); /*0x609c*/
+    sub_4D5C(a1: (__int64)v152); /*0x60a8*/
+  }
+  else
+  {
+    sub_10990(a1: &v120); /*0x55dc*/
+  }
+  v90 = objc_retainAutoreleasedReturnValue(+[NSString stringWithUTF8String:](&OBJC_CLASS___NSString, "stringWithUTF8String:", sub_BB24(a1: &v120))); /*0x6130*/
+  v121 = objc_retainAutoreleasedReturnValue(objc_msgSend(v95, "valueForKey:")); /*0x615c*/
+  objc_release(v90); /*0x6160*/
+  std::string::~string(this: &v120); /*0x6168*/
+  v88 = location[0]; /*0x6170*/
+  v148 = &v118; /*0x6184*/
+  v147 = 1; /*0x618c*/
+  v89 = sub_93F8C(a1: v10); /*0x6194*/
+  sub_94104(a1: v146, a2: v89, a3: 0); /*0x61a8*/
+  v11 = sub_1094C(a1: v146); /*0x61b8*/
+  v87 = sub_3A0924(a1: v11); /*0x61c8*/
+  sub_10964(a1: (__int64)v146); /*0x61cc*/

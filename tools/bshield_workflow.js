@@ -1,3 +1,8 @@
+/* Historical orchestration template, not an audited description of the binary.
+ * The instance ID is stale and the original prompts contain assumptions now
+ * corrected in docs/repository-audit.md (VM, crypto, monitor roles).
+ * Retained for provenance; this audit did not execute the workflow.
+ */
 export const meta = {
   name: 'bshield-functional-map',
   description: 'Reverse the bshield ARM64 iOS protection library into a full functional map via parallel IDA-MCP subagents',

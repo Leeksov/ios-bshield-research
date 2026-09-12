@@ -86,8 +86,38 @@ Authenticated plaintext SHA-256:
 | `8453` | End of final field and plaintext |
 
 Offsets are monotonically nondecreasing and all fields are in bounds. The raw
-field slices are preserved without guessing their types or string encodings.
-Their further decoding and interpretation remain separate work.
+field slices preserve the inner ciphertext.
+
+## Inner layer: custom-state ChaCha4
+
+`0x3A04BC` sets the parser object's first u32 to 2 and stores the embedded 16-word
+state at +4. The inline field loop in `0xB43B4` actually uses that first u32 as a
+**double-round count**, so fields use four ChaCha rounds, not twenty. For an
+absolute byte position `p` in the original container:
+
+```text
+block counter = floor(p / 64) + 1
+keystream byte = block(state, counter, two double rounds)[p % 64]
+plaintext byte = ciphertext[p] XOR keystream byte
+```
+
+Starting the stream at zero for each field is wrong: offsets are absolute.
+The script `tools/verify_field_slice.py` executes original instructions from
+`0xB4584` to `0xB4EF4` with explicit parser-state and buffer inputs. Every one of
+the 391 fields matches the independent Python decoder, including unaligned and
+cross-block fields. No calls, syscalls or instruction patches are needed.
+All 391 results are readable strings in this sample. They inherit authenticity
+from the verified outer container; no separate per-field tag is asserted.
+
+The table includes a URL (field 10), `bshield.Config.server_url` (17),
+`bshield.ShieldRequest` (109), `controller` (150), paths, protocol labels and
+numeric strings. See [registry-fields.md](registry-fields.md) and the exact
+`analysis/recovery/fields.json` data.
+
+Additional native routines (`0x388214`, `0x529FC`) handle envelopes with an
+81-byte prefix and 16-byte trailer. Their input ciphertexts and complete
+protocol/key mapping have not been recovered here. Decoding the inner table
+does not establish that its state decrypts every other payload.
 
 ## Reproduction and validation
 

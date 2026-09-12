@@ -1,0 +1,29 @@
+{
+  "record_size": 24,
+  "records": [
+    {
+      "address": "0x451a20",
+      "mask": 1,
+      "install": "0x2a15a4",
+      "remove": "0x2a233c"
+    },
+    {
+      "address": "0x451a38",
+      "mask": 2,
+      "install": "0x2a4460",
+      "remove": "0x2a53e8"
+    },
+    {
+      "address": "0x451a50",
+      "mask": 4,
+      "install": "0x29f510",
+      "remove": "0x29fff8"
+    },
+    {
+      "address": "0x451a68",
+      "mask": 8,
+      "install": "0x2a3098",
+      "remove": "0x2a3500"
+    }
+  ]
+}

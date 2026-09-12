@@ -1,72 +1,33 @@
-# Detection Map
+# Detection surface — evidence levels
 
-The 8 detection categories, their functions, methods, and responses.
+The prior eight-category table mixed confirmed operations, string indicators
+and broad runtime claims. The categories remain useful for navigation, but
+presence of an import or pathname is not proof of a complete detection/response
+path. The original table is preserved in `history/ad4426b/`.
 
-All detection strings are XOR-0x55 encrypted (see
-[decrypted_strings.md](decrypted_strings.md)); detection APIs are resolved
-at runtime via `dlsym(handle=-3)`, so they have no static `BL` callers.
+| Surface | Evidence in this sample | What remains unproven |
+|---|---|---|
+| Injection / hooking | Native dlsym symbol-instruction tests in `0x37B6E0`; dyld-related imports and decoded names; inner fields 156–159, 268–326 | Exhaustive detector-to-response mapping |
+| Frida indicators | Inner fields 144/284 (`27042`), 303–308 (paths), plus XOR strings | Whether each path/port is tested in every host configuration |
+| Jailbreak indicators | Inner fields 212–258, including Cydia/Sileo/Zebra/palera1n paths and URL schemes | Exact enabled rules and runtime outcomes |
+| Dynamic image injection | Inner fields 260/261 (`DYLD_INSERT_LIBRARIES`) and 386–390 (dyld APIs) | Runtime policy and callback coverage |
+| Debugging | Decoded `Debugging`; thread/debug-related APIs; native environment checks | Import presence alone does not classify all thread code as anti-debug |
+| TLS | `0x11CE64` → system trust at `0x11CA14`, then certificate-derived check at `0x11CB98` | Complete pin set and configured validation implementation |
+| File/resource integrity | Decoded RuleTable/FileId/ResourceId names and path data | Complete verification algorithm and rule serialization |
+| Registry readiness | `0x3A0924` and inline ChaCha4 decoders | This is not itself an anti-tamper assertion or master detection gate |
 
-## Summary table
+The eight listed `loadShield:` sites (`0x55B8`, `0x61BC`, `0x7090`, `0x7C98`,
+`0x88A4`, `0x9464`, `0xA114`, `0xACC8`) are **actual calls to the ready getter**.
+They do not establish eight detection functions. The first two precede decoding
+fields 0/1 (`i`, `n`) and Objective-C `valueForKey:` access. The binary contains
+394 ready-getter BLs and 788 registry-lookup BLs overall; neither number is a
+count of distinct security detections.
 
-| # | Detection | Function | Method | On-detect response |
-|---|-----------|----------|--------|--------------------|
-| 1 | dylib injection (tweak blocklist) | `sub_529FC`, `sub_388214` | dyld enum + name match | deferred kill |
-| 2 | Frida agent / server | `sub_529FC`, `sub_388214` | name match + path check | deferred kill |
-| 3 | Jailbreak paths | loadShield sites | `fopen`/`openat`/`NSFileManager` existence | deferred kill |
-| 4 | dyld image add/remove hook | callback via `_dyld_register_func_for_add_image`/`_remove_image` + `_dladdr` | enumerate images / return-address check | deferred kill |
-| 5 | Anti-debug | `task_threads`/`thread_get_state`/`thread_suspend`/`backtrace`/`clock_gettime`; `EXC_ARM_DA_DEBUG` in `sub_2B035C` | debugger/thread-state probe | deferred kill |
-| 6 | Cert pinning | `sub_11CE64` → `sub_11CA14` + `sub_11CB98` | `SecTrust` validate + pin match | reject (`cancelAuthenticationChallenge`) |
-| 7 | File / code integrity | loadShield sites + `fopen`/`fread`/`fileno` | file read & verify | deferred kill |
-| 8 | Anti-tamper asserts | `sub_94104` (788 xrefs) | runtime integrity asserts | C++ exception → terminate |
+Darwin `dlsym` handle `-3` is `RTLD_SELF`, not `RTLD_DEFAULT` (`-2`). Absence of a
+direct call to a dynamically resolved API does not imply absence of the API's
+behavior, and presence of a static import does not prove a particular behavior.
 
-## loadShield detection call sites
-
-The 8 sites in `+[ShieldLoader loadShield:]` @ `0x54bc` that invoke a
-detection function after the `sub_3A0924` flag check:
-
-`0x55b8`, `0x61bc`, `0x7090`, `0x7c98`, `0x88a4`, `0x9464`, `0xa114`,
-`0xacc8`
-
-Each follows the pattern:
-```c
-if (sub_3A0924(config) != 0) {
-    run_detection_N();   // the BL immediately after the CBZ
-}
-```
-
-## Decrypted detection strings
-
-### Tweak / injection libraries (dyld image name-match)
-`MobileSubstrate`, `RocketBootstrap`, `cynject`, `SubstrateLoader.dylib`,
-`SSLKillSwitch`, `TweakInject.dylib`, `CydiaSubstrate`, `PreferenceLoader`,
-`WeeLoader`, `libhooker`, `SubstrateInserter`, `SubstrateBootstrap`,
-`Substitute`, `FridaGadget`, `frida`, `libcycript`, `dyld.bypass`
-
-### Frida paths
-`/usr/lib/frida/frida-agent.dylib`, `/usr/sbin/frida-server`
-
-### Jailbreak paths (file existence)
-`/System/Applications/Utilities/Console.app`,
-`/System/Applications/Utilities/Terminal.app`, `/dev/fakevar`, `/.file`,
-`/.jbroot`, `/usr/lib/systemhook`, `/usr/lib/roothideinit.dylib`,
-`/usr/lib/roothidepatch.dylib`, `/Library/Caches`
-
-### dlsym-resolved APIs (handle `-3` / `RTLD_DEFAULT`)
-`_dyld_image_count`, `_dyld_get_image_name`, `openat`, `abort`, `exit`,
-`_exit`, `read`, `fread`, `fopen`, `pthread_create`
-
-## Detection surface from imports
-
-Detection categories inferred from linked imports (strings are encrypted in
-the VM, so the import table is the ground truth for *what can be checked*):
-
-- **dylib inject**: `_dyld_register_func_for_add_image` / `_remove_image` +
-  `_dladdr`
-- **anti-debug**: `_task_threads`, `_thread_get_state`, `_thread_info`,
-  `_thread_suspend`, `_thread_terminate`, `_mach_thread_self`,
-  `_pthread_mach_thread_np`, `_pthread_from_mach_thread_np`, `_backtrace`,
-  `_clock_gettime`
-- **file / jailbreak**: `_fopen`/`_fread`/`_fclose`/`_fileno`, `_closedir`
-  (→ opendir/readdir), `_NSHomeDirectory`, `NSFileManager`
-- **network / phone-home**: `_socket`, `_connect`, `NSURLConnection`
-- **response**: `_abort` (only OpenSSL `OPENSSL_die`), `_thread_terminate`
+New complete string evidence is in [registry-fields.md](registry-fields.md),
+with raw hex and offsets in [fields.json](../analysis/recovery/fields.json).
+The recovered Google Storage URL in field 10 is a stored string; this audit did
+not contact it or verify it as the destination of any running application's data.

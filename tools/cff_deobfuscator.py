@@ -1,5 +1,9 @@
 """
-bshield CFF (Control-Flow Flattening) deobfuscator for IDA Pro 9.4+.
+bshield heuristic CFF explorer for IDA Pro 9.4+.
+
+Historical local-block analysis: this is not a verified full CFG rewrite.
+It can miss shared tails and does not provide a sound whole-function register
+or stack-alias model. Prefer Unslopper for the validated BShield CFF corpus.
 
 OLLVM-style CFF pattern found in bshield:
   - 64-bit "state" var on stack (e.g. var_58 @ SP+0x18)
@@ -18,10 +22,10 @@ Output per function:
   state -> {handler_ea, next_states[], ends_ret, conditional, BL calls[]}.
 
 Usage inside IDA:
-    exec(open('/path/cff_deobfuscator.py').read())
+    import cff_deobfuscator
     print(cff_deobfuscator.run([0x28F444, 0x11970]))
   or to annotate IDA database with per-handler comments:
-    cff_deobfuscator.run([0x28F444, 0x11970], annotate=True)
+    cff_deobfuscator.run([0x28F444, 0x11970], annotate_db=True)
 """
 
 import ida_funcs, ida_gdl, idc, ida_ua, idaapi
@@ -314,16 +318,16 @@ def run(func_eas, annotate_db=False):
     return "\n\n".join(reports)
 
 
-# Known bshield CFF functions (verified)
+# Historical candidate functions (not all are CFF)
 DEFAULT_TARGETS = [
     0x28F444,   # response armer (deferred-kill dispatcher)
-    0x11970,    # ChaCha20-like block wrapper (config-key decoder path)
+    0x11970,    # std::string helper; not ChaCha
     0x54bc,     # +[ShieldLoader loadShield:] orchestrator (26KB, CFF)
-    0x529FC,    # VM/dyld-image scanner giant
-    0x388214,   # VM/dyld-image scanner giant (twin)
-    0x2A233C,   # thread_terminate killer
+    0x529FC,    # native envelope / environment-check giant
+    0x388214,   # native envelope / environment-check giant (twin)
+    0x2A233C,   # crash-handler thread cleanup
     0x2A15A4,   # crash-handler / exception-port installer
 ]
 
 if __name__ == "__main__":
-    print(run(DEFAULT_TARGETS, annotate_db=True))
+    print(run(DEFAULT_TARGETS, annotate_db=False))

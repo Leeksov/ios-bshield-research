@@ -51,6 +51,34 @@ class RecoveryTests(unittest.TestCase):
         self.assertNotEqual(actual.hex(),snapshot['tag'])
         self.assertEqual(trace['retval'],0)
 
+    def test_inner_field_values(self):
+        decoded=r.decode_fields((ROOT/'analysis/recovery/registry.bin').read_bytes())
+        self.assertEqual(decoded['count'],391)
+        fields=decoded['fields']
+        for i,text in [(0,'i'),(17,'bshield.Config.server_url'),
+                       (109,'bshield.ShieldRequest'),(150,'controller'),(390,'_dyld_get_image_header')]:
+            self.assertEqual(fields[i]['text_utf8'],text)
+        self.assertTrue(all(x['text_utf8'] is not None for x in fields))
+        self.assertEqual(decoded,json.loads((ROOT/'analysis/recovery/fields.json').read_text()))
+
+    def test_archive_hashes(self):
+        import hashlib
+        manifest=json.loads((ROOT/'history/ad4426b/manifest.json').read_text())
+        for row in manifest:
+            self.assertEqual(hashlib.sha256((ROOT/row['archive']).read_bytes()).hexdigest(),row['sha256'])
+
+    @unittest.skipUnless((ROOT/'context/bshield').exists(),'Private binary is not distributed')
+    def test_all_inner_fields_against_native_slice(self):
+        import sys
+        sys.path.insert(0,str(ROOT/'tools'))
+        try:
+            from verify_field_slice import verify
+            result=verify(ROOT/'context/bshield',(ROOT/'analysis/recovery/registry.bin').read_bytes())
+        finally:
+            sys.path.pop(0)
+        self.assertEqual(result['fields_checked'],391)
+        self.assertTrue(result['all_matched'])
+
     @unittest.skipUnless((ROOT/'context/bshield').exists(),'Private binary is not distributed')
     def test_native_prefix_and_tag(self):
         blob,snapshot=r.extract(ROOT/'context/bshield')

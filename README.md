@@ -7,6 +7,8 @@ and IDA database are not distributed; place the sample at `context/bshield`.
 an interpreter and Poly1305 with a big-integer KDF. The registry is now recovered
 offline with its original authentication tag verified. See
 [the reassessment](docs/obfuscation-reassessment.md) for evidence and limits.
+The follow-up [repository audit](docs/repository-audit.md) corrects further
+claims and preserves all original documentation/scripts in [history](history/README.md).
 
 | Item | Verified result |
 |---|---|
@@ -17,6 +19,7 @@ offline with its original authentication tag verified. See
 | `0x3A95B4` | Poly1305 block processing, 44/44/42-bit limbs |
 | Blob | 8469 bytes at VA `0x3E0160`, including a 16-byte tag |
 | Recovered container | 8453 bytes, 391 fields, valid monotonic offset index |
+| Inner field cipher | custom-state ChaCha4; all 391 fields decoded and native-verified |
 | Emulated key preparation | 14,970 instructions using either loader |
 | Alleged opcode at `+0xA37` | Boolean hook-detection result, not a fetched opcode |
 
@@ -54,10 +57,12 @@ Output:
   tag and plaintext hash.
 - `registry.bin`: authenticated outer-container plaintext.
 - `registry.json`: index, embedded field state and 391 raw field slices. The
-  slices are **not claimed to be decoded strings**.
+  slices preserve the inner ciphertext.
+- `fields.json`: all 391 decoded strings with IDs, offsets and exact bytes; see
+  [the readable table](docs/registry-fields.md).
 
 Checked results are in [analysis/recovery](analysis/recovery). The extracted
-state is not a standard IETF ChaCha key/nonce tuple: the implementation replaces
+outer state is not a standard IETF ChaCha key/nonce tuple: the implementation replaces
 the normal constant words as well. See [crypto analysis](docs/crypto-analysis.md).
 
 `tools/unicorn_vm.py` is a compatibility entry point for the new tool. The old
@@ -98,11 +103,26 @@ equivalence proof. Results cover this small corpus, not every protected function
 or all previously supported protectors. Machine-readable evidence:
 [analysis/unslopper-validation.json](analysis/unslopper-validation.json).
 
+## Verify the inner layer and audit
+
+```sh
+python3 tools/verify_field_slice.py --registry analysis/recovery/registry.bin \
+  --output work/field-validation.json
+python3 tools/audit_binary.py --output work/audit
+node tests/test_frida_registry.js
+```
+
+All 391 inner field results match the original native ARM64 decoder slice.
+The recovered state also exposes protobuf type names and configuration keys.
+It is not a universal key for the separate external-envelope paths; those need
+matching input samples. The Frida dumper now hooks the parser object correctly,
+with pointer/layout mock tests; no on-device success is claimed.
+
 ## Earlier research
 
-The following retain the earlier detection and response investigation. Their
-claims were not all revalidated by the recovery work; the reassessment and new
-crypto analysis take precedence where they conflict.
+The following have been corrected against the pinned binary. Each distinguishes
+confirmed behavior from unverified runtime claims; original versions are kept
+byte-for-byte in the history archive.
 
 - [Architecture](docs/architecture.md)
 - [Detection map](docs/detection-map.md)

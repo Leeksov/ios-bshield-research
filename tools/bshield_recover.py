@@ -111,11 +111,13 @@ def extract(binary, backend='unicorn', rootfs=None, budget=1_000_000):
     return blob, snapshot
 
 
-def chacha_block(state, counter):
+def chacha_block(state, counter, double_rounds=10):
     """ChaCha20 rounds with the binary's arbitrary 16-word initial state.
 
     This sample does NOT use the standard expand-32-byte-k constants.
     """
+    if not 0 <= counter < (1 << 32) or not 1 <= double_rounds <= 10:
+        raise ValueError('Unsupported counter or round count')
     s=list(struct.unpack('<16I',state)); s[12]=counter; x=s.copy()
     def qr(a,b,c,d):
         def rol(v,n): return ((v<<n)|(v>>(32-n)))&0xffffffff
@@ -123,7 +125,7 @@ def chacha_block(state, counter):
         x[c]=(x[c]+x[d])&0xffffffff; x[b]=rol(x[b]^x[c],12)
         x[a]=(x[a]+x[b])&0xffffffff; x[d]=rol(x[d]^x[a],8)
         x[c]=(x[c]+x[d])&0xffffffff; x[b]=rol(x[b]^x[c],7)
-    for _ in range(10):
+    for _ in range(double_rounds):
         for indices in [(0,4,8,12),(1,5,9,13),(2,6,10,14),(3,7,11,15),
                         (0,5,10,15),(1,6,11,12),(2,7,8,13),(3,4,9,14)]:
             qr(*indices)
@@ -164,6 +166,32 @@ def registry(plaintext):
                       for i,(a,b) in enumerate(zip(offsets,offsets[1:]))]}
 
 
+def decode_fields(plaintext):
+    """Decode the inner ChaCha4 layer with absolute container byte positions.
+
+    Parser 0x3A04BC sets the object round-count word to 2 (double rounds).
+    Slice 0xB4584..0xB4EF4 uses counter=position//64+1 and byte=position%64.
+    The field state and ciphertext were authenticated by the outer layer.
+    """
+    info=registry(plaintext)
+    state=bytes.fromhex(info['field_state'])
+    blocks={}
+    fields=[]
+    for field in info['fields']:
+        start=field['offset']; end=start+field['size']; decoded=bytearray()
+        for pos in range(start,end):
+            counter=pos//64+1
+            if counter not in blocks: blocks[counter]=chacha_block(state,counter,2)
+            decoded.append(plaintext[pos]^blocks[counter][pos%64])
+        raw=bytes(decoded)
+        try: text=raw.decode('utf-8')
+        except UnicodeDecodeError: text=None
+        fields.append({'id':field['id'],'offset':start,'size':len(raw),
+                       'decoded_hex':raw.hex(),'text_utf8':text})
+    return {'cipher':'custom-state ChaCha4','double_rounds':2,
+            'counter':'absolute_offset // 64 + 1','count':info['count'],'fields':fields}
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--binary',type=Path,default=Path(__file__).resolve().parents[1]/'context/bshield')
@@ -183,6 +211,7 @@ def main():
     args.output.mkdir(parents=True,exist_ok=True)
     (args.output/'registry.bin').write_bytes(plaintext)
     (args.output/'registry.json').write_text(json.dumps(decoded,indent=2)+'\n')
+    (args.output/'fields.json').write_text(json.dumps(decode_fields(plaintext),indent=2)+'\n')
     (args.output/'recovery.json').write_text(json.dumps(snapshot,indent=2)+'\n')
     print(json.dumps(snapshot,indent=2))
 

@@ -18,8 +18,10 @@ by native tests of instructions returned by `dlsym`:
 This is a detector result. There is no opcode fetch, virtual PC or guest handler
 semantics established by those accesses. Calling it a bit-test opcode dispatcher
 was incorrect. Nor does a long native function or a high basic-block count alone
-prove virtualization. The much larger `0x529FC` and `0x388214` were not fully
-reconstructed during this correction; no global absence-of-VM claim is made.
+prove virtualization. The much larger `0x529FC` and `0x388214` have now also been decompiled. They
+contain native envelope processing and repeated environment checks; they are
+not merely dyld scanners. Their complete protocol is still not reconstructed,
+and no global absence-of-VM claim is made.
 
 ## Actual flattening
 
@@ -64,10 +66,11 @@ structural validity, not every possible semantic equivalence property.
 
 ## Limits and next investigations
 
-- Further decode/type the 391 registry fields using the embedded state.
+- Completed follow-up: all 391 fields decoded and checked against native code;
+  see [registry-fields.md](registry-fields.md).
 - Identify the unrolled four-table key-preparation primitive independently.
-- Reconstruct the two other giant functions before making claims about VMs
-  elsewhere in the binary.
+- Reconstruct the complete external-envelope protocols of the two other giants
+  using matching ciphertext samples; code-level observations are in the audit.
 - Expand Unslopper's regression corpus beyond these six CFF functions and one
   ordinary vector-size helper.
 

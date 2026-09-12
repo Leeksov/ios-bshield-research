@@ -1,92 +1,29 @@
-# Bypass Guide
+# Historical patch claims — audited limitations
 
-All points statically verified. **For authorized assessment only** — your own
-app, pentest engagements, CTF.
+The original guide is preserved verbatim in
+[the archive](../history/ad4426b/docs__bypass-guide.md). Its assertion that all
+listed bypasses were verified is withdrawn. No on-device bypass validation was
+performed by this audit.
 
-## Static patches
+| Original proposal | Audited conclusion |
+|---|---|
+| Return zero from `0x3A0924` to disable every detection | It is a registry-ready getter. At examined callers, false yields an empty decoded string. Broad protection and host-app behavior were not validated. |
+| NOP calls to `0xB43B4` to prevent every response | Those calls exist, but the function also performs initialization and reporting operations. Universal effects were not established. |
+| Force the latch at `0x4572BC` | Nonzero makes `0x28F444` return early; another routine tests the latch separately. No general safety or completeness claim follows. |
+| NULL the alleged `{id,func}` handler table | The real table has four `{mask,install,remove}` records. The old layout was wrong; mutating it was not tested. |
+| Return one from `0x11CE64` to bypass pinning | Alters this validator's result. Complete pinning coverage and other network paths were not established. |
+| NOP two thread-termination calls | They belong to crash-handler cleanup, with alternative pthread-cancel branches. This does not establish global termination suppression. |
+| Hook `0x2B9400` as a guaranteed harmless POST suppression | It accepts the HTTP method as an argument and returns request-related state through a hidden result. Host effects were not validated. |
 
-| # | Target | Address | Patch / hook | Effect |
-|---|--------|---------|--------------|--------|
-| 1 | master switch | `sub_3A0924` @ `0x3a0924` | `MOV W0, #0; RET` (`00 00 80 D2 C0 03 5F D6`) | disables all 48 gated detections at once |
-| 2 | response arming | `BL sub_B43B4` @ `0x52c0` & `0x5514` | NOP (`1F 20 03 D5`) | response subsystem never arms (event 456 not fired) |
-| 3 | response latch | `dword_4572BC` @ `0x4572bc` | force `= 1` permanently | skip the arm path; or `= 0` to skip dispatch |
-| 4 | handler table | `0x451a20` | NULL each entry (`sub_2A15A4`, `sub_2A233C`, `sub_2A4460`) | neutralize deferred-kill dispatch |
-| 5 | cert pinning | `sub_11CE64` @ `0x11ce64` | `MOV W0, #1; RET` (`20 00 80 D2 C0 03 5F D6`) | pin always validates |
-| 6 | thread killer | `sub_2A233C` @ `0x2a233c` | NOP the two `BL thread_terminate` (`0x2a24f0`, `0x2a26e4`) | killer can't terminate threads |
-| 7 | phone-home | `sub_2B9400` | hook | capture / suppress the POST without crashing |
+The old byte labels were also wrong: `00 00 80 D2` and `20 00 80 D2` encode
+`MOV X0,#0/#1`, not `MOV W0`. Correct labeling does not validate a proposed bypass.
 
-### ARM64 patch bytes (little-endian)
+The previous Frida examples could modify read-only image-name memory and assumed
+pointer/call semantics without runtime evidence. They remain available as
+historical text, not as tested recommendations. The registry dumper has instead
+been corrected to observe the actual parser object and its vector bounds;
+its JavaScript pointer/layout mocks pass, while device testing remains pending.
 
-```
-MOV W0, #0   →  00 00 80 D2
-MOV W0, #1   →  20 00 80 D2
-RET          →  C0 03 5F D6
-NOP          →  1F 20 03 D5
-```
-
-### Recommended single-point disable
-
-Patch #1 alone (`sub_3A0924 → MOV W0,#0; RET`) disables every detection that
-goes through the `cfg+128` gate — that's all 48 gated sites including the 8
-loadShield detections. This is the smallest, cleanest bypass.
-
-If the target also checks `dword_4572BC` at continue points (not observed,
-but defensive), combine with #3.
-
-## Runtime hooks (Frida)
-
-For targets where binary patching isn't viable (code signature, on-device
-only), hook the imported APIs the VM resolves via `dlsym`:
-
-```js
-// Sanitize dyld image names — defeats tweak-blocklist name-match.
-const dyld = Module.findExportByName(null, '_dyld_get_image_name');
-Interceptor.attach(dyld, {
-  onLeave(retval) {
-    const name = retval.readCString();
-    const block = ['MobileSubstrate','CydiaSubstrate','libhooker','Substitute',
-                   'FridaGadget','frida','libcycript','SubstrateLoader.dylib'];
-    if (block.some(b => name.includes(b))) retval.writeUtf8String(''); 
-  }
-});
-
-// Return not-found for jailbreak paths.
-const fopen = Module.findExportByName(null, 'fopen');
-Interceptor.attach(fopen, {
-  onEnter(args) {
-    const p = args[0].readCString();
-    if (p && (p.includes('/dev/fakevar') || p.includes('jbroot') ||
-              p.includes('frida') || p.includes('systemhook'))) {
-      args[0] = Memory.allocUtf8String('/nonexistent');
-    }
-  }
-});
-
-// Defeat anti-debug thread probes.
-Interceptor.attach(Module.findExportByName(null, 'task_threads'), {
-  onLeave(retval) { retval.replace(0x2); /* KERN_FAILURE */ }
-});
-Interceptor.attach(Module.findExportByName(null, 'thread_get_state'), {
-  onLeave(retval) { retval.replace(0x2); }
-});
-```
-
-## Dumping the config blob plaintext
-
-See [`tools/frida_dump_registry.js`](../tools/frida_dump_registry.js). Hook
-`sub_93F8C` after init to dump the decoded registry (endpoint, config keys,
-detection rules).
-
-## Cert pinning (alternative)
-
-Instead of patching `sub_11CE64`, the ObjC delegate methods can be hooked to
-always call the `useCredential` / default handler:
-
-- `-[Function14 connection:willSendRequestForAuthenticationChallenge:]` @ `0x119ca4`
-- `-[Function8 Function11:challenge:completionHandler:]` @ `0x11ab54`
-
-## What bypassing does *not* give you
-
-The config-blob plaintext (endpoint, rules) is produced by the VM at runtime.
-Bypassing detection does **not** decrypt the blob — for that, use the
-registry dumper, not a bypass. See [crypto-analysis.md](crypto-analysis.md).
+For data recovery, use the authenticated offline workflow in the README. It now
+recovers both the outer registry and all inner fields, without treating a patched
+success return as cryptographic verification.
