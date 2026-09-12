@@ -4,7 +4,7 @@ The original "deferred kill" interpretation overstated what the cited code
 proved. The examined table and thread operations describe crash-monitor setup
 and teardown. Security checks do exist, including the crypto-linked checks in
 `0x37B6E0`, but these monitor routines do not by themselves establish a universal
-process-kill mechanism. Original notes are preserved under `history/ad4426b/`.
+process-kill mechanism. Original notes are preserved under the [initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb).
 
 ## Setup and dispatch
 

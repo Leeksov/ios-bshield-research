@@ -3,7 +3,7 @@
 The prior eight-category table mixed confirmed operations, string indicators
 and broad runtime claims. The categories remain useful for navigation, but
 presence of an import or pathname is not proof of a complete detection/response
-path. The original table is preserved in `history/ad4426b/`.
+path. The original table is preserved in the [initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb).
 
 | Surface | Evidence in this sample | What remains unproven |
 |---|---|---|

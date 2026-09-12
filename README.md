@@ -8,7 +8,7 @@ an interpreter and Poly1305 with a big-integer KDF. The registry is now recovere
 offline with its original authentication tag verified. See
 [the reassessment](docs/obfuscation-reassessment.md) for evidence and limits.
 The follow-up [repository audit](docs/repository-audit.md) corrects further
-claims and preserves all original documentation/scripts in [history](history/README.md).
+claims. Original documentation and scripts remain available in the [initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb).
 
 | Item | Verified result |
 |---|---|
@@ -122,7 +122,7 @@ with pointer/layout mock tests; no on-device success is claimed.
 
 The following have been corrected against the pinned binary. Each distinguishes
 confirmed behavior from unverified runtime claims; original versions are kept
-byte-for-byte in the history archive.
+in the [initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb).
 
 - [Architecture](docs/architecture.md)
 - [Detection map](docs/detection-map.md)

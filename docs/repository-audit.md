@@ -1,11 +1,10 @@
 # Repository audit — 2026-09-13
 
-This audit revisits both the original `ad4426b` research and the first recovery
-commit `f2d2e72`. It is not a claim that every one of 13,880 functions or every
-runtime path has been reconstructed. Original text and scripts are preserved
-byte-for-byte under [history/ad4426b](../history/ad4426b), with a hash manifest.
-The first recovery edit was too broad in replacing the README and exploratory
-harness without a visible archive; the archive now makes that material explicit.
+This audit revisits the [original research](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb) and the
+[first recovery commit](https://github.com/Leeksov/bshield-research/commit/7a4d22423b48c7425861524c2d0ff8d3b42989e7).
+It is not a claim that every one of 13,880 functions or every runtime path has
+been reconstructed. Earlier versions remain available through Git history;
+there is no separate snapshot directory in the current tree.
 
 ## Claim-by-claim results
 

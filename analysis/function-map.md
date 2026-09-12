@@ -1,7 +1,7 @@
 # Function Map — audited 2026-09-13
 
 Address → function reference for the protection-relevant code in bshield.
-See [the claim audit](../docs/repository-audit.md); original wording is archived.
+See [the claim audit](../docs/repository-audit.md); original wording is in the [initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb/analysis/function-map.md).
 All addresses are Mach-O VAs (image base `0x0`). Rows whose supporting routines
 are not listed in the audit evidence remain historical navigation leads, not
 newly proven semantics. In particular the exact lazy-decoder family count,

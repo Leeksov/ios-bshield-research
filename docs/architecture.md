@@ -1,7 +1,7 @@
 # Architecture — audited map
 
 This map describes the pinned ARM64 sample. See [the full audit](repository-audit.md)
-for corrections to the original version, retained in `history/ad4426b/`.
+for corrections to the original version, retained in the [initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb).
 Addresses are Mach-O VAs at image base zero; use segment-specific file translation.
 
 ## Bootstrap and object layers

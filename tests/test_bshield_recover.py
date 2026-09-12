@@ -61,12 +61,6 @@ class RecoveryTests(unittest.TestCase):
         self.assertTrue(all(x['text_utf8'] is not None for x in fields))
         self.assertEqual(decoded,json.loads((ROOT/'analysis/recovery/fields.json').read_text()))
 
-    def test_archive_hashes(self):
-        import hashlib
-        manifest=json.loads((ROOT/'history/ad4426b/manifest.json').read_text())
-        for row in manifest:
-            self.assertEqual(hashlib.sha256((ROOT/row['archive']).read_bytes()).hexdigest(),row['sha256'])
-
     @unittest.skipUnless((ROOT/'context/bshield').exists(),'Private binary is not distributed')
     def test_all_inner_fields_against_native_slice(self):
         import sys

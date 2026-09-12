@@ -1,7 +1,7 @@
 # Historical patch claims — audited limitations
 
 The original guide is preserved verbatim in
-[the archive](../history/ad4426b/docs__bypass-guide.md). Its assertion that all
+[the initial commit](https://github.com/Leeksov/bshield-research/tree/22aefe1c2b7a64177b1e33af09bff4d24b6ef4fb/docs/bypass-guide.md). Its assertion that all
 listed bypasses were verified is withdrawn. No on-device bypass validation was
 performed by this audit.
 
