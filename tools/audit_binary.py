@@ -28,13 +28,13 @@ def audit(data):
         text=bytes(v^0x55 for v in part)
         if len(text)>=4 and all(32<=v<127 for v in text):strings.append({'va':hex(0x3dbfa0+pos),'text':text.decode()})
         pos+=len(part)+1
-    xor={'range':['0x3dbfa0','0x40daf1'],'rule':'split at raw 0x55; entire fragment XOR0x55; length>=4; ASCII32..126 only',
+    xor={'sha256':SHA256,'range':['0x3dbfa0','0x40daf1'],'rule':'split at raw 0x55; entire fragment XOR0x55; length>=4; ASCII32..126 only',
          'occurrences':len(strings),'unique':len({x['text'] for x in strings}),'strings':strings}
     table=[]
     for i in range(4):
         mask,install,remove=struct.unpack('<QQQ',read_va(data,0x451a20+24*i,24))
         table.append({'address':hex(0x451a20+24*i),'mask':mask,'install':hex(install),'remove':hex(remove)})
-    return {'direct-calls':calls,'xor-strings':xor,'monitor-table':{'record_size':24,'records':table}}
+    return {'direct-calls':calls,'xor-strings':xor,'monitor-table':{'sha256':SHA256,'record_size':24,'records':table}}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

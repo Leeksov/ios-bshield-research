@@ -269,9 +269,11 @@ def linearize(graph, max_depth=4096):
 def annotate(graph):
     for sc, (h, ns, ret, calls) in graph['states'].items():
         nxt = ", ".join("0x%016X" % n for n in ns) or ("RET" if ret else "?")
-        cmt = "CFF state 0x%016X @ handler; next=%s%s" % (
+        cmt = "Heuristic CFF state 0x%016X @ handler; next=%s%s" % (
             sc, nxt, " [cond]" if len(ns) > 1 else "")
-        idc.set_cmt(h, cmt, 0)
+        existing = idc.get_cmt(h, 0) or ''
+        if cmt not in existing.splitlines():
+            idc.set_cmt(h, (existing + '\n' + cmt).strip(), 0)
 
 
 # ---------------------------------------------------------------------------
@@ -284,7 +286,7 @@ def format_report(graph):
         graph['func'], graph['dispatcher'],
         hex(graph['state_slot']) if graph['state_slot'] is not None else "?",
         graph['work_reg'],
-        ("0x%016X" % graph['entry_state']) if graph['entry_state'] else "?",
+        ("0x%016X" % graph['entry_state']) if graph['entry_state'] is not None else "?",
         graph['n_states']))
     for sc in sorted(graph['states'].keys(), key=lambda x: x & MASK64):
         h, ns, ret, calls = graph['states'][sc]
@@ -310,7 +312,7 @@ def run(func_eas, annotate_db=False):
     for ea in func_eas:
         g = analyze_cff(ea)
         if g is None:
-            reports.append("=== 0x%X : NOT CFF (or <3 dispatch states) ===" % ea)
+            reports.append("=== 0x%X : no supported CFF pattern recognized ===" % ea)
             continue
         if annotate_db:
             annotate(g)

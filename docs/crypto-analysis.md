@@ -132,5 +132,5 @@ when the private sample is available. The binary is SHA-gated; address reuse on
 another build is rejected.
 
 The XOR `0x55` string layer remains a separate mechanism; `0xC874` was simplified
-and inspected again. The earlier complete string table is retained as historical
-data, rather than presented as newly revalidated in its entirety.
+and inspected again. The earlier XOR-string selection is retained with corrected claims; the
+reproducible scan and its explicit filtering rule are in `analysis/audit`.

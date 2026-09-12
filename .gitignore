@@ -23,3 +23,6 @@ venv/
 
 # Frida
 *.log
+
+# Reproducible local runs and scratch files
+/work/

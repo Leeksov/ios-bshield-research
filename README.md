@@ -26,14 +26,16 @@ claims. Original documentation and scripts remain available in the [initial comm
 ## Reproduce the authenticated recovery
 
 Requires Python 3.9+ and Unicorn. Chomper additionally requires its iOS rootfs.
-The checked environment used the existing installed Unicorn/Chomper packages.
+Checked package versions are Unicorn 2.1.2 and Chomper 0.3.8; each new runtime
+report records package/Python versions. The iOS rootfs is supplied separately
+and its contents can affect the full diagnostic call.
 
 ```sh
-python3 -m pip install unicorn
+python3 -m pip install -r requirements.txt
 python3 tools/bshield_recover.py --output work/recovery-unicorn
 
 # Optional second loading path:
-python3 -m pip install chomper
+python3 -m pip install -r requirements-chomper.txt
 python3 tools/bshield_recover.py --backend chomper \
   --rootfs /path/to/rootfs/ios --output work/recovery-chomper
 
@@ -74,7 +76,10 @@ A full native-call diagnostic is also available as
 `tools/bshield_chomper_trace.py --rootfs /path/to/rootfs/ios --output work/native.json`.
 In the recorded rootfs, the native checks alter the MAC length to 8192 and the
 function returns false. The rejected tag is independently reproduced in tests;
-this is distinct from the successful authenticated prefix recovery.
+this is distinct from the successful authenticated prefix recovery. Exit status
+0 means that the native diagnostic call returned (inspect `retval` and the tag
+comparison); an interrupted/error run writes a diagnostic report and exits 1.
+Its instruction budget applies to the target call, not Chomper/rootfs loading.
 
 ## Unslopper
 
@@ -90,10 +95,10 @@ Seven BShield functions were compared with the plugin off, on, and on again:
 | VA | Role | Lines off → on |
 |---|---|---:|
 | `0x3A95B4` | Poly1305 blocks | 102 → 61 |
-| `0x28F444` | Response armer | 89 → 22 |
+| `0x28F444` | Monitor setup | 89 → 22 |
 | `0x11970` | String helper | 136 → 61 |
-| `0x2A233C` | Thread response routine | 164 → 29 |
-| `0x2A15A4` | Exception response routine | 342 → 99 |
+| `0x2A233C` | Crash-handler thread cleanup | 164 → 29 |
+| `0x2A15A4` | Mach exception monitor setup | 342 → 99 |
 | `0xC874` | XOR decoder | 53 → 13 |
 | `0x4DCC` | Vector size, negative control | 4 → 4 |
 
@@ -116,7 +121,26 @@ All 391 inner field results match the original native ARM64 decoder slice.
 The recovered state also exposes protobuf type names and configuration keys.
 It is not a universal key for the separate external-envelope paths; those need
 matching input samples. The Frida dumper now hooks the parser object correctly,
-with pointer/layout mock tests; no on-device success is claimed.
+with pointer/layout/lifecycle mock tests; no on-device success is claimed.
+It checks the parser entry bytes before hooking, skips the alternate envelope
+mode, and reattaches after a module reload. The entry check is not a full-image
+hash verification.
+
+The Python suite also runs on a public checkout without the private sample:
+two native tests are explicitly skipped there. Node.js 18+ is required for the
+JavaScript mock tests. Generated `work/` output is ignored by Git.
+
+## Tool scope
+
+| Tool | Status |
+|---|---|
+| `bshield_recover.py` / `unicorn_vm.py` | Supported authenticated recovery CLI |
+| `verify_field_slice.py` | Independent native-slice comparison; records input hash |
+| `audit_binary.py` | Read-only direct-call, monitor-table and XOR-string inventory |
+| `bshield_chomper_trace.py` | Environment-dependent native diagnostic |
+| `frida_dump_registry.js` | Parser observer; mocked tests only |
+| `cff_deobfuscator.py` | Legacy IDA heuristic explorer, not a sound CFG proof; annotations are opt-in |
+| `bshield_workflow.js` | Historical orchestration template with stale instance/API assumptions; not a runnable supported CLI |
 
 ## Earlier research
 

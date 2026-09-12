@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional iOS loader; also requires a separately supplied iOS rootfs.
+chomper==0.3.8

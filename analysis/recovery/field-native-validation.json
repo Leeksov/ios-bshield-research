@@ -1,5 +1,10 @@
 {
   "sample_sha256": "206dbaf5382a5d6ad5c592c82e2eac263891310c18d51203a7e57c200450e8b6",
+  "registry_sha256": "66589dfdd457e2b04ef81d7c1f5fea4dc029ad0972670514857f2016f7e956ab",
+  "environment": {
+    "python": "3.9.6",
+    "unicorn": "2.1.2"
+  },
   "slice_start": "0xb4584",
   "slice_stop": "0xb4ef4",
   "fields_checked": 391,

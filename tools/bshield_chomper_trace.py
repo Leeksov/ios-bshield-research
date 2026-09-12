@@ -11,7 +11,7 @@ import json
 import logging
 from pathlib import Path
 import struct
-from bshield_recover import SHA256, BLOB_VA, BLOB_LEN, ENTRY
+from bshield_recover import SHA256, BLOB_VA, BLOB_LEN, ENTRY, runtime_versions
 
 
 def main():
@@ -35,7 +35,7 @@ def main():
     blob=emu.create_buffer(BLOB_LEN); vector=emu.create_buffer(24); output=emu.create_buffer(4)
     emu.uc.mem_write(blob,bytes(emu.uc.mem_read(module.base+BLOB_VA,BLOB_LEN)))
     emu.uc.mem_write(vector,struct.pack('<QQQ',blob,blob+BLOB_LEN,blob+BLOB_LEN))
-    report={'sha256':SHA256,'instructions':0,'phase':'native_call','updates':[],'tag_comparisons':[]}
+    report={'sha256':SHA256,'environment':runtime_versions(True),'instructions':0,'phase':'native_call','updates':[],'tag_comparisons':[]}
     calls=Counter()
     def hook(uc,address,size,_):
         report['instructions']+=1
@@ -62,5 +62,6 @@ def main():
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps(report,indent=2))
+    return 0 if report['status']=='returned' else 1
 
-if __name__=='__main__': main()
+if __name__=='__main__': raise SystemExit(main())

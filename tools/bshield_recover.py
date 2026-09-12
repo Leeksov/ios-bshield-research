@@ -10,6 +10,8 @@ import hashlib
 import hmac
 import json
 import logging
+from importlib.metadata import version
+import platform
 import struct
 from pathlib import Path
 
@@ -21,20 +23,34 @@ BLOB_VA, BLOB_LEN = 0x3E0160, 8469
 def segments(data):
     if len(data) < 32 or struct.unpack_from('<I', data)[0] != 0xFEEDFACF:
         raise ValueError('Expected thin 64-bit Mach-O')
+    command_end = 32 + struct.unpack_from('<I', data, 20)[0]
+    if command_end > len(data):
+        raise ValueError('Truncated load commands')
     off = 32
     for _ in range(struct.unpack_from('<I', data, 16)[0]):
+        if off + 8 > command_end:
+            raise ValueError('Truncated load command header')
         cmd, size = struct.unpack_from('<II', data, off)
-        if size < 8 or off + size > len(data):
+        if size < 8 or size % 8 or off + size > command_end:
             raise ValueError('Invalid load command')
         if cmd == 0x19:
+            if size < 72:
+                raise ValueError('Truncated segment command')
+            nsects = struct.unpack_from('<I', data, off + 64)[0]
+            if size != 72 + nsects * 80:
+                raise ValueError('Invalid segment section count')
             name, va, vs, fo, fs = struct.unpack_from('<16sQQQQ', data, off + 8)
             if fo + fs > len(data) or fs > vs:
                 raise ValueError('Invalid segment')
             yield va, vs, fo, fs
         off += size
+    if off != command_end:
+        raise ValueError('Load command size/count mismatch')
 
 
 def read_va(data, va, size):
+    if va < 0 or size < 0:
+        raise ValueError('VA and size must be nonnegative')
     for base, _, off, length in segments(data):
         if base <= va and va + size <= base + length:
             return data[off + va - base:off + va - base + size]
@@ -42,6 +58,12 @@ def read_va(data, va, size):
 
 
 def extract(binary, backend='unicorn', rootfs=None, budget=1_000_000):
+    if backend not in ('unicorn', 'chomper'):
+        raise ValueError('Unknown backend')
+    if not isinstance(budget, int) or budget < 1:
+        raise ValueError('Instruction budget must be positive')
+    if backend == 'chomper' and (rootfs is None or not Path(rootfs).is_dir()):
+        raise ValueError('Chomper requires an existing iOS rootfs')
     from unicorn import Uc, UC_ARCH_ARM64, UC_MODE_ARM, UC_HOOK_CODE
     from unicorn.arm64_const import (UC_ARM64_REG_X0, UC_ARM64_REG_X1,
         UC_ARM64_REG_X2, UC_ARM64_REG_SP, UC_ARM64_REG_PC, UC_ARM64_REG_LR)
@@ -79,7 +101,8 @@ def extract(binary, backend='unicorn', rootfs=None, budget=1_000_000):
     uc.reg_write(UC_ARM64_REG_X0, vector)
     uc.reg_write(UC_ARM64_REG_X1, output)
     uc.reg_write(UC_ARM64_REG_LR, 0)
-    snapshot = {'backend': backend, 'instructions': 0, 'sha256': SHA256}
+    snapshot = {'backend': backend, 'instructions': 0, 'sha256': SHA256,
+                'environment': runtime_versions(backend == 'chomper')}
     def hook(u, address, size, _):
         snapshot['instructions'] += 1
         if snapshot['instructions'] > budget:
@@ -106,16 +129,20 @@ def extract(binary, backend='unicorn', rootfs=None, budget=1_000_000):
         uc.emu_start(slide+ENTRY, 0, timeout=30_000_000, count=budget+1)
     finally:
         uc.hook_del(handle)
-    if 'poly_key' not in snapshot:
+    if 'poly_key' not in snapshot or 'state' not in snapshot:
         raise RuntimeError('Prefix did not reach the capture point')
     return blob, snapshot
 
 
 def chacha_block(state, counter, double_rounds=10):
-    """ChaCha20 rounds with the binary's arbitrary 16-word initial state.
+    """ChaCha rounds with the binary's arbitrary 16-word initial state.
 
     This sample does NOT use the standard expand-32-byte-k constants.
     """
+    if len(state) != 64:
+        raise ValueError('ChaCha state must be 64 bytes')
+    if not isinstance(counter, int) or not isinstance(double_rounds, int):
+        raise ValueError('Counter and round count must be integers')
     if not 0 <= counter < (1 << 32) or not 1 <= double_rounds <= 10:
         raise ValueError('Unsupported counter or round count')
     s=list(struct.unpack('<16I',state)); s[12]=counter; x=s.copy()
@@ -190,6 +217,12 @@ def decode_fields(plaintext):
                        'decoded_hex':raw.hex(),'text_utf8':text})
     return {'cipher':'custom-state ChaCha4','double_rounds':2,
             'counter':'absolute_offset // 64 + 1','count':info['count'],'fields':fields}
+
+
+def runtime_versions(with_chomper=False):
+    info={'python':platform.python_version(),'unicorn':version('unicorn')}
+    if with_chomper: info['chomper']=version('chomper')
+    return info
 
 
 def main():

@@ -1,0 +1,2 @@
+# CPU emulator version used by the checked recovery runs.
+unicorn==2.1.2

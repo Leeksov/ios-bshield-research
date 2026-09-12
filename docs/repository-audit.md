@@ -41,7 +41,7 @@ there is no separate snapshot directory in the current tree.
 | No URL in the encrypted registry | **False** | Field 10 contains a Google Storage URL. Presence does not prove an active reporting destination. |
 | 211 unique XOR strings were fully documented | **Not reproducible as written** | Original page was a selection, not a full 211-row dump. Its stated split/printable rule lacks a length threshold. Explicit length>=4 yields 142 occurrences / 88 unique candidates. |
 | `libcyscript` is the literal | **Typo** | The bytes decode to `libcycript`. |
-| Old Frida dumper is ready/guaranteed | **False** | It used UInt64 as NativePointer, missed the terminal offset, misread the singleton and guessed string-key ABI. Replaced; pointer mocks pass, device validation remains absent. |
+| Old Frida dumper is ready/guaranteed | **False** | It used UInt64 as NativePointer, missed the terminal offset, misread the singleton and guessed string-key ABI. Replaced; pointer/layout/lifecycle mocks pass, device validation remains absent. |
 | Old CFF script proves full CFG semantics | **Not established** | It uses local register/stack-offset heuristics and does not reliably follow multi-block handler tails. Keep as historical exploration; Unslopper has a separate bounded planner. |
 | Shown `D2` opcodes are `MOV W0` | **Incorrect label** | They are 64-bit `MOV X0` encodings. The 32-bit aliases use top byte `52`; neither demonstrates bypass correctness. |
 
